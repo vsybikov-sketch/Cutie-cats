@@ -3,34 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Мяу-Сортировка</title>
+  <meta name="application-name" content="Мяу-Сортировка" />
+  <meta name="theme-color" content="#fff4e6" />
+  <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Мяу-Сортировка" />
-  <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="theme-color" content="#fff6eb" />
-  <meta name="application-name" content="Мяу-Сортировка" />
-  <meta name="format-detection" content="telephone=no" />
-  <title>Мяу-Сортировка</title>
-
-  <!-- Встроенный SVG-фавикон с милым рыжим котёнком (безопасное URL-кодирование) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23fff3e0'/%3E%3Cstop offset='100%25' stop-color='%23ffd6b0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='128' height='128' rx='28' fill='url(%23bg)'/%3E%3Cpath d='M28 60 L24 26 L54 44 Z' fill='%23f6a55e' stroke='%236d4329' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M100 60 L104 26 L74 44 Z' fill='%23f6a55e' stroke='%236d4329' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M32 52 L30 34 L48 44 Z' fill='%23ffadad'/%3E%3Cpath d='M96 52 L98 34 L80 44 Z' fill='%23ffadad'/%3E%3Cellipse cx='64' cy='72' rx='40' ry='34' fill='%23f9b775' stroke='%236d4329' stroke-width='4'/%3E%3Cpath d='M56 40 Q64 49 72 40' fill='none' stroke='%23d97b38' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M64 38 L64 48' stroke='%23d97b38' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='48' cy='70' r='5.5' fill='%233d251e'/%3E%3Ccircle cx='80' cy='70' r='5.5' fill='%233d251e'/%3E%3Ccircle cx='46' cy='68' r='2' fill='%23ffffff'/%3E%3Ccircle cx='78' cy='68' r='2' fill='%23ffffff'/%3E%3Cellipse cx='38' cy='79' rx='6' ry='3.5' fill='%23ff8fa3' opacity='0.7'/%3E%3Cellipse cx='90' cy='79' rx='6' ry='3.5' fill='%23ff8fa3' opacity='0.7'/%3E%3Cpolygon points='60,76 68,76 64,81' fill='%23ff758f'/%3E%3Cpath d='M56 84 Q60 89 64 83 Q68 89 72 84' fill='none' stroke='%236d4329' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='92' cy='38' r='7' fill='%23ff6b8b'/%3E%3C/svg%3E" />
-  <link id="appleTouchIcon" rel="apple-touch-icon" sizes="180x180" href="" />
-  <link id="pwaManifest" rel="manifest" href="" />
-
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23ffe4c4'/%3E%3Cpath d='M24 44 L22 18 L44 32 Z' fill='%23ff9b54' stroke='%235a3825' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M76 44 L78 18 L56 32 Z' fill='%23ff9b54' stroke='%235a3825' stroke-width='4' stroke-linejoin='round'/%3E%3Cellipse cx='50' cy='58' rx='32' ry='27' fill='%23ff9b54' stroke='%235a3825' stroke-width='4'/%3E%3Ccircle cx='38' cy='54' r='4.5' fill='%233d2518'/%3E%3Ccircle cx='62' cy='54' r='4.5' fill='%233d2518'/%3E%3Cpolygon points='50,60 45,66 55,66' fill='%23ff7b9c'/%3E%3Cpath d='M43 70 Q50 76 57 70' fill='none' stroke='%233d2518' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
   <style>
     :root {
-      --bg-top: #fff8ef;
-      --bg-bottom: #fde8d3;
-      --wood-light: #e7b98a;
-      --wood-mid: #d39b66;
-      --wood-dark: #a66f3f;
-      --wood-shadow: rgba(122, 74, 38, 0.22);
-      --text-main: #5c3a21;
-      --text-soft: #8c6244;
-      --accent: #ff7a8a;
-      --accent-dark: #e65c6f;
-      --gold: #ffcf56;
-      --card-bg: rgba(255, 252, 247, 0.88);
+      --bg-top: #fff9f0;
+      --bg-bottom: #fde6d2;
+      --wood-light: #dfab76;
+      --wood-mid: #c58852;
+      --wood-dark: #9c6234;
+      --wood-shadow: rgba(114, 67, 30, 0.22);
+      --rug-bg: #fff3e6;
+      --rug-border: #f0b892;
+      --rug-stitch: #e59b71;
+      --ink: #4a3123;
+      --ink-soft: #7f5d49;
+      --card: rgba(255, 252, 247, 0.9);
+      --accent: #ff8c5a;
+      --accent-2: #ff6b8b;
+      --mint: #5ec2a6;
+      --gold: #f5b73b;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
     }
 
     * {
@@ -44,138 +44,155 @@
       margin: 0;
       padding: 0;
       width: 100%;
-      height: 100vh;
+      height: 100%;
       height: 100dvh;
-      min-height: 100%;
       overflow: hidden;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      color: var(--text-main);
-      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Nunito", "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, var(--bg-top) 0%, #fff1e0 48%, var(--bg-bottom) 100%);
       touch-action: manipulation;
     }
 
-    body {
+    /* Cozy nursery background decor */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 18% 12%, rgba(255, 214, 165, 0.38) 0%, transparent 40%),
+        radial-gradient(circle at 85% 18%, rgba(255, 190, 200, 0.28) 0%, transparent 38%),
+        radial-gradient(circle at 50% 90%, rgba(255, 224, 185, 0.35) 0%, transparent 50%);
+      z-index: 0;
+    }
+
+    .app {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 760px;
+      height: 100%;
+      height: 100dvh;
+      margin: 0 auto;
       display: flex;
-      justify-content: center;
-      align-items: stretch;
-      padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+      flex-direction: column;
+      padding: calc(8px + var(--safe-top)) 10px calc(10px + var(--safe-bottom));
+      gap: 6px;
     }
 
     @media (display-mode: standalone) {
-      html, body {
-        overscroll-behavior: none;
-        background-color: #fff6eb;
-      }
-      body {
-        padding-top: max(10px, env(safe-area-inset-top, 0px));
-        padding-bottom: max(12px, env(safe-area-inset-bottom, 0px));
+      .app {
+        padding-top: max(14px, var(--safe-top));
+        padding-bottom: max(14px, var(--safe-bottom));
       }
     }
 
-    /* Основной контейнер приложения */
-    .app {
-      position: relative;
-      width: 100%;
-      max-width: 520px;
-      height: 100%;
-      display: flex;
-      flex-direction: column;
-      padding: 10px 12px 12px;
-      gap: 8px;
-      overflow: hidden;
-    }
-
-    /* Декоративные мягкие круги на фоне */
-    .bg-deco {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      overflow: hidden;
-      z-index: 0;
-    }
-    .bg-deco span {
-      position: absolute;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.45);
-    }
-    .bg-deco span:nth-child(1) { width: 180px; height: 180px; top: -40px; left: -50px; }
-    .bg-deco span:nth-child(2) { width: 140px; height: 140px; top: 120px; right: -40px; }
-    .bg-deco span:nth-child(3) { width: 200px; height: 200px; bottom: -60px; left: 20%; opacity: 0.35; }
-
-    /* Верхняя компактная шапка */
-    .topbar {
-      position: relative;
-      z-index: 2;
+    /* HUD Header */
+    .hud {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      background: var(--card-bg);
-      border: 2px solid rgba(211, 155, 102, 0.35);
-      border-radius: 20px;
-      padding: 6px 12px;
-      box-shadow: 0 4px 12px rgba(145, 93, 52, 0.08);
+      gap: 6px;
       flex-shrink: 0;
+      min-height: 40px;
     }
 
-    .badge-group {
+    .hud-group {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
+      flex-wrap: nowrap;
     }
 
     .pill {
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      background: #fff3e3;
-      border: 1.5px solid #efd0b1;
-      border-radius: 14px;
-      padding: 4px 10px;
+      background: var(--card);
+      border: 1.5px solid rgba(197, 136, 82, 0.28);
+      border-radius: 999px;
+      padding: 6px 11px;
       font-size: 13px;
-      font-weight: 700;
-      color: var(--text-main);
+      font-weight: 800;
+      color: var(--ink);
+      box-shadow: 0 3px 8px rgba(130, 82, 42, 0.08);
       white-space: nowrap;
     }
 
-    .pill .val {
-      color: #d95d71;
+    .pill-level {
+      background: linear-gradient(135deg, #fff7eb, #ffe9cf);
     }
 
-    .sound-btn {
+    .pill-moves {
+      font-weight: 700;
+      color: var(--ink-soft);
+      font-size: 12.5px;
+    }
+
+    .pill-fish {
+      background: linear-gradient(135deg, #fffbe8, #ffefc2);
+      border-color: rgba(240, 175, 50, 0.45);
+      color: #8c5312;
+      transition: transform 0.2s ease;
+    }
+
+    .pill-fish.bump {
+      animation: fishBump 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .pill-fish.shake {
+      animation: shakeX 0.42s ease;
+    }
+
+    @keyframes fishBump {
+      0%, 100% { transform: scale(1); }
+      45% { transform: scale(1.18); }
+    }
+
+    @keyframes shakeX {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-5px); }
+      40% { transform: translateX(5px); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+
+    .icon-btn {
       width: 36px;
       height: 36px;
-      border-radius: 14px;
-      border: 1.5px solid #efd0b1;
-      background: #fff3e3;
-      color: var(--text-main);
-      display: flex;
+      border-radius: 50%;
+      border: 1.5px solid rgba(197, 136, 82, 0.3);
+      background: var(--card);
+      color: var(--ink);
+      font-size: 16px;
+      display: inline-flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      transition: transform 0.15s ease, background 0.15s ease;
+      box-shadow: 0 3px 8px rgba(130, 82, 42, 0.09);
+      transition: transform 0.14s ease, background 0.14s ease;
       padding: 0;
-    }
-    .sound-btn:active {
-      transform: scale(0.92);
-    }
-    .sound-btn.muted {
-      opacity: 0.55;
-      background: #f5ebe0;
-    }
-
-    /* Верхняя интерактивная зона: 2 корзинки и Кошкин домик по центру */
-    .top-stage {
-      position: relative;
-      z-index: 2;
-      display: grid;
-      grid-template-columns: 1fr auto 1fr;
-      align-items: end;
-      gap: 8px;
-      padding: 2px 4px 4px;
       flex-shrink: 0;
     }
 
-    /* Плетёные корзинки (без текстовых подписей!) */
+    .icon-btn:active { transform: scale(0.92); }
+    .icon-btn.active {
+      background: #ffe6ce;
+      border-color: #e69b63;
+    }
+
+    /* Upper Sanctuary: Basket - House - Basket */
+    .sanctuary {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: flex-end;
+      gap: 8px;
+      padding: 2px 4px 4px;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 2;
+    }
+
     .basket-wrap {
       display: flex;
       justify-content: center;
@@ -184,317 +201,485 @@
 
     .basket {
       position: relative;
-      width: 86px;
-      height: 78px;
+      width: 92px;
+      height: 82px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: flex-end;
       cursor: pointer;
-      border-radius: 18px;
-      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.2s ease;
-      padding-bottom: 2px;
+      border-radius: 16px;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      touch-action: none;
     }
 
-    .basket:active {
-      transform: scale(0.95);
+    .basket.drag-over {
+      box-shadow: 0 0 0 3px rgba(180, 128, 86, 0.45);
+      background: rgba(255, 245, 232, 0.45);
     }
 
-    .basket.hint-source {
+    .basket.hint-source,
+    .basket.hint-target {
       animation: hintPulse 0.9s ease-in-out infinite;
     }
 
-    .basket.hint-target {
-      animation: hintTargetPulse 0.9s ease-in-out infinite;
+    .basket.hint-source {
+      box-shadow: 0 0 0 3px #ff8c5a, 0 0 16px rgba(255, 140, 90, 0.55);
+      background: rgba(255, 238, 224, 0.65);
     }
 
-    .basket-cat-slot {
-      position: relative;
-      z-index: 2;
-      width: 56px;
-      height: 56px;
-      margin-bottom: -24px;
+    .basket.hint-target {
+      box-shadow: 0 0 0 3px #4fc09c, 0 0 16px rgba(79, 192, 156, 0.55);
+      background: rgba(226, 252, 243, 0.65);
+    }
+
+    .basket-slot {
+      position: absolute;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 62px;
+      height: 64px;
       display: flex;
       align-items: flex-end;
       justify-content: center;
+      z-index: 2;
       pointer-events: none;
+    }
+
+    .basket-slot .cat-wrap {
+      pointer-events: auto;
     }
 
     .basket-svg {
+      width: 86px;
+      height: 44px;
       position: relative;
       z-index: 3;
-      width: 78px;
-      height: 38px;
-      display: block;
-      filter: drop-shadow(0 4px 5px rgba(122, 74, 38, 0.22));
       pointer-events: none;
+      filter: drop-shadow(0 4px 5px rgba(120, 74, 34, 0.2));
     }
 
-    /* Кошкин домик сверху по центру */
-    .house-wrap {
-      position: relative;
+    /* Cozy Cat House */
+    .house-zone {
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: flex-end;
+      position: relative;
     }
 
-    .cat-house {
+    .house-box {
       position: relative;
-      width: 112px;
+      width: 118px;
       height: 98px;
       display: flex;
       align-items: flex-end;
       justify-content: center;
       transform-origin: center bottom;
-      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
     }
 
-    .cat-house.bounce {
-      animation: houseBounce 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+    .house-box.bounce {
+      animation: houseBounce 0.46s cubic-bezier(0.34, 1.56, 0.64, 1);
     }
 
-    .cat-house svg {
-      width: 100%;
-      height: 100%;
-      display: block;
-      filter: drop-shadow(0 6px 10px rgba(130, 78, 42, 0.2));
+    @keyframes houseBounce {
+      0% { transform: scale(1, 1); }
+      30% { transform: scale(1.1, 0.9); }
+      60% { transform: scale(0.95, 1.07); }
+      100% { transform: scale(1, 1); }
     }
 
-    .cat-house .house-window-glow {
+    .house-svg {
+      width: 116px;
+      height: 98px;
+      filter: drop-shadow(0 5px 10px rgba(120, 72, 36, 0.18));
+    }
+
+    .house-win {
       transition: fill 0.25s ease, filter 0.25s ease;
     }
-    .cat-house.glowing .house-window-glow {
-      fill: #ffe066;
-      filter: drop-shadow(0 0 8px #ffd43b);
-    }
 
-    .house-door-anchor {
-      position: absolute;
-      bottom: 14px;
-      left: 50%;
-      width: 12px;
-      height: 12px;
-      transform: translateX(-50%);
-      pointer-events: none;
-    }
-
-    .house-chimney-anchor {
-      position: absolute;
-      top: 6px;
-      right: 22px;
-      width: 10px;
-      height: 10px;
-      pointer-events: none;
+    .house-box.glow .house-win {
+      fill: #ffe87a !important;
+      filter: drop-shadow(0 0 6px rgba(255, 214, 70, 0.95));
     }
 
     .house-counter {
-      margin-top: -6px;
+      margin-top: -10px;
       position: relative;
       z-index: 4;
+      background: linear-gradient(135deg, #fffaf3, #ffebd5);
+      border: 1.5px solid #e0a574;
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #7d4a26;
+      box-shadow: 0 2px 6px rgba(114, 67, 30, 0.14);
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      background: #fff6e8;
-      border: 1.5px solid #e6c39c;
-      border-radius: 999px;
-      padding: 2px 10px;
-      font-size: 12px;
-      font-weight: 800;
-      color: var(--text-main);
-      box-shadow: 0 3px 6px rgba(122, 74, 38, 0.14);
     }
 
-    .house-counter .val {
-      color: #d95d71;
-    }
-
-    /* Игровое поле с деревянными полками */
-    .board {
-      position: relative;
-      z-index: 2;
-      flex: 1 1 auto;
+    /* Shelves Board */
+    .board-scroll {
+      flex: 1;
       min-height: 0;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px 10px;
-      align-content: center;
-      padding: 4px 2px;
       overflow-y: auto;
       overflow-x: hidden;
+      -webkit-overflow-scrolling: touch;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 4px 2px 8px;
     }
 
-    .board.compact {
-      gap: 8px 8px;
+    .board {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px 12px;
+      align-items: end;
+      margin: auto 0;
     }
 
-    .shelf-slot {
+    @media (min-width: 660px) {
+      .board {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px 16px;
+      }
+    }
+
+    .shelf {
       position: relative;
       display: flex;
       flex-direction: column;
-      justify-content: flex-end;
-      min-height: 76px;
-      padding: 6px 6px 0;
-      border-radius: 16px;
+      align-items: stretch;
+      padding: 6px 4px 0;
+      border-radius: 14px;
+      transition: background 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
       cursor: pointer;
-      transition: transform 0.18s ease, background 0.2s ease, box-shadow 0.2s ease;
+      min-width: 0;
     }
 
-    .shelf-slot:active {
-      transform: scale(0.98);
+    .shelf.drag-over {
+      background: rgba(255, 245, 232, 0.55);
+      box-shadow: 0 0 0 2.5px rgba(176, 126, 84, 0.45);
     }
 
-    .shelf-slot.completed-glow {
-      background: radial-gradient(circle at 50% 60%, rgba(255, 232, 128, 0.78), rgba(255, 232, 128, 0) 75%);
-      box-shadow: 0 0 18px rgba(255, 207, 86, 0.85);
-    }
-
-    .shelf-slot.hint-source {
+    .shelf.hint-target {
+      background: rgba(226, 252, 243, 0.6);
+      box-shadow: 0 0 0 3px #4fc09c, 0 0 16px rgba(79, 192, 156, 0.45);
       animation: hintPulse 0.9s ease-in-out infinite;
     }
 
-    .shelf-slot.hint-target {
-      animation: hintTargetPulse 0.9s ease-in-out infinite;
+    .shelf.completed-glow {
+      background: radial-gradient(circle at 50% 60%, rgba(255, 224, 120, 0.48), transparent 72%);
     }
 
-    .cats-row {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      align-items: end;
-      gap: 2px;
-      height: 58px;
+    @keyframes hintPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.025); }
+    }
+
+    /* Strictly fitted 4-slot centered flex row so 4 kittens NEVER overflow */
+    .shelf-slots {
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      width: 100%;
+      height: 66px;
       padding: 0 4px;
       position: relative;
       z-index: 2;
+      min-width: 0;
     }
 
-    .cat-cell {
-      position: relative;
-      width: 100%;
-      height: 56px;
+    @media (max-width: 370px) {
+      .shelf-slots { height: 58px; padding: 0 2px; }
+    }
+
+    @media (min-width: 520px) {
+      .shelf-slots { height: 74px; }
+    }
+
+    .slot {
+      flex: 0 0 25%;
+      width: 25%;
+      max-width: 25%;
+      min-width: 0;
+      height: 100%;
       display: flex;
       align-items: flex-end;
       justify-content: center;
+      position: relative;
     }
 
-    /* Деревянная полка */
-    .wood-plank {
+    /* Wooden shelf plank + centered middle-zone pastel rug */
+    .shelf-plank {
       position: relative;
-      z-index: 1;
-      height: 14px;
       width: 100%;
+      height: 16px;
       border-radius: 7px;
-      background: linear-gradient(180deg, #eec498 0%, #d89f68 55%, #b87b46 100%);
-      border: 1.5px solid #9e6637;
+      background: linear-gradient(180deg, #ecc08f 0%, var(--wood-light) 35%, var(--wood-mid) 78%, var(--wood-dark) 100%);
       box-shadow:
-        0 4px 0 #945d31,
-        0 7px 10px var(--wood-shadow),
-        inset 0 2px 0 rgba(255, 245, 230, 0.55);
+        0 4px 8px var(--wood-shadow),
+        inset 0 1.5px 1px rgba(255, 244, 225, 0.65);
+      z-index: 1;
       margin-top: -3px;
     }
 
-    .wood-plank::before,
-    .wood-plank::after {
+    .shelf-plank::before,
+    .shelf-plank::after {
       content: "";
       position: absolute;
-      bottom: -5px;
+      bottom: -6px;
       width: 10px;
-      height: 5px;
-      background: #8c562c;
-      border-radius: 0 0 4px 4px;
+      height: 7px;
+      border-radius: 0 0 5px 5px;
+      background: linear-gradient(180deg, #a76c3d, #7c4b25);
     }
-    .wood-plank::before { left: 12px; }
-    .wood-plank::after { right: 12px; }
+    .shelf-plank::before { left: 14px; }
+    .shelf-plank::after { right: 14px; }
 
-    /* Векторный котёнок */
-    .kitten {
-      width: 48px;
-      height: 52px;
-      max-width: 100%;
+    /* Pastel central rug indicating the pickable middle zone */
+    .shelf-rug {
+      position: absolute;
+      top: -3px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 52%;
+      height: 8px;
+      border-radius: 6px 6px 4px 4px;
+      background: linear-gradient(180deg, #fff7ee, #f8d8c2);
+      border: 1.5px solid var(--rug-border);
+      box-shadow: 0 1px 3px rgba(140, 82, 42, 0.18);
+      pointer-events: none;
+    }
+
+    .shelf-rug::after {
+      content: "";
+      position: absolute;
+      left: 5px;
+      right: 5px;
+      top: 2px;
+      border-top: 1.5px dashed var(--rug-stitch);
+      opacity: 0.7;
+    }
+
+    /* Kitten Wrapper & Animations */
+    .cat-wrap {
+      width: 100%;
+      max-width: 64px;
+      height: 100%;
       display: flex;
       align-items: flex-end;
       justify-content: center;
-      transform-origin: center bottom;
-      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.15s ease;
-      filter: drop-shadow(0 3px 3px rgba(92, 58, 33, 0.18));
-    }
-
-    .kitten svg {
-      width: 100%;
-      height: 100%;
-      overflow: visible;
-    }
-
-    .kitten.selected {
-      transform: translateY(-10px) scale(1.08);
-      filter: drop-shadow(0 8px 8px rgba(255, 110, 130, 0.38));
-      animation: catSelectedSway 0.85s ease-in-out infinite alternate;
-    }
-
-    .kitten.hidden-flying {
-      opacity: 0;
-    }
-
-    .kitten.happy {
-      animation: catHappyBounce 0.45s ease-in-out infinite alternate;
-    }
-
-    /* Живые анимации котят */
-    .kitten .cat-tail {
-      transform-origin: 48px 46px;
-      animation: tailWag 2.8s ease-in-out infinite;
-    }
-    .kitten .cat-eyes-open {
-      transform-origin: 32px 30px;
-      animation: catBlink 4.2s infinite;
-    }
-    .kitten.happy .cat-eyes-open {
-      display: none;
-    }
-    .kitten .cat-eyes-happy {
-      display: none;
-    }
-    .kitten.happy .cat-eyes-happy {
-      display: block;
-    }
-
-    /* Летящий котёнок и частицы */
-    .flying-layer {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 50;
-      overflow: hidden;
-    }
-
-    .flying-kitten {
-      position: fixed;
-      width: 52px;
-      height: 56px;
-      margin-left: -26px;
-      margin-top: -28px;
-      will-change: transform, opacity;
-      filter: drop-shadow(0 8px 10px rgba(92, 58, 33, 0.25));
-    }
-
-    .particle {
-      position: fixed;
-      pointer-events: none;
-      font-size: 16px;
-      line-height: 1;
-      will-change: transform, opacity;
-      z-index: 55;
-    }
-
-    /* Нижняя панель инструментов */
-    .toolbar {
       position: relative;
-      z-index: 2;
+      transform-origin: center bottom;
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.18s ease, filter 0.18s ease;
+      touch-action: none;
+      cursor: grab;
+    }
+
+    .cat-wrap.is-locked {
+      cursor: not-allowed;
+      filter: saturate(0.84) brightness(0.95);
+      transform: translateY(2px) scale(0.94);
+    }
+
+    .cat-wrap.is-movable:hover {
+      transform: translateY(-3px) scale(1.03);
+    }
+
+    .cat-wrap.is-selected {
+      transform: translateY(-12px) scale(1.08);
+      z-index: 5;
+      filter: drop-shadow(0 8px 10px rgba(120, 70, 35, 0.28));
+      animation: selectedBob 0.85s ease-in-out infinite;
+    }
+
+    @keyframes selectedBob {
+      0%, 100% { transform: translateY(-11px) scale(1.08); }
+      50% { transform: translateY(-16px) scale(1.1); }
+    }
+
+    .cat-wrap.is-dragging-origin {
+      opacity: 0.22;
+      transform: scale(0.9);
+    }
+
+    .cat-wrap.hint-source {
+      z-index: 6;
+      filter: drop-shadow(0 0 8px rgba(255, 130, 70, 0.95));
+      animation: catHintBounce 0.75s ease-in-out infinite;
+    }
+
+    @keyframes catHintBounce {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-9px) scale(1.09); }
+    }
+
+    .cat-wrap.head-shake {
+      animation: catNoShake 0.42s ease;
+    }
+
+    @keyframes catNoShake {
+      0%, 100% { transform: translateY(2px) scale(0.94) rotate(0deg); }
+      20% { transform: translateY(2px) scale(0.94) rotate(-10deg); }
+      45% { transform: translateY(2px) scale(0.94) rotate(10deg); }
+      70% { transform: translateY(2px) scale(0.94) rotate(-7deg); }
+      88% { transform: translateY(2px) scale(0.94) rotate(5deg); }
+    }
+
+    .cat-wrap.celebrate {
+      animation: catCelebrate 0.42s ease-in-out infinite;
+    }
+
+    @keyframes catCelebrate {
+      0%, 100% { transform: translateY(0) scale(1, 1); }
+      50% { transform: translateY(-10px) scale(1.06, 0.96); }
+    }
+
+    .cat-svg {
+      width: 100%;
+      height: auto;
+      max-height: 100%;
+      display: block;
+      overflow: visible;
+      filter: drop-shadow(0 2px 3px rgba(95, 58, 30, 0.16));
+    }
+
+    /* Internal SVG parts animated */
+    .cat-tail {
+      transform-origin: 76px 84px;
+      animation: tailWag 3.2s ease-in-out infinite;
+    }
+
+    @keyframes tailWag {
+      0%, 100% { transform: rotate(0deg); }
+      40% { transform: rotate(8deg); }
+      75% { transform: rotate(-6deg); }
+    }
+
+    .cat-eyes-open {
+      transform-origin: 50px 48px;
+      animation: catBlink 4.6s ease-in-out infinite;
+    }
+
+    @keyframes catBlink {
+      0%, 91%, 100% { transform: scaleY(1); }
+      95% { transform: scaleY(0.08); }
+    }
+
+    .cat-head {
+      transform-origin: 50px 54px;
+      transition: transform 0.14s ease-out;
+    }
+
+    .cat-ear-l { transform-origin: 30px 30px; transition: transform 0.2s ease; }
+    .cat-ear-r { transform-origin: 70px 30px; transition: transform 0.2s ease; }
+
+    .cat-pupil-l, .cat-pupil-r {
+      transition: transform 0.1s linear;
+    }
+
+    .cat-eyes-happy,
+    .cat-yawn-mouth,
+    .cat-lick-paw,
+    .cat-tongue {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Bird watching mode: alert wide eyes, perked ears */
+    .cat-wrap.watching-bird .cat-eyes-open {
+      animation: none;
+      transform: scale(1.12);
+    }
+    .cat-wrap.watching-bird .cat-ear-l { transform: rotate(-9deg) translateY(-2px); }
+    .cat-wrap.watching-bird .cat-ear-r { transform: rotate(9deg) translateY(-2px); }
+
+    /* Happy eyes during celebration */
+    .cat-wrap.celebrate .cat-eyes-open { opacity: 0; }
+    .cat-wrap.celebrate .cat-eyes-happy { opacity: 1; }
+
+    /* Idle Animation 1: Stretch */
+    .cat-wrap.anim-stretch .cat-body-group {
+      transform-origin: 50px 92px;
+      animation: catStretchBody 1.9s ease-in-out forwards;
+    }
+    .cat-wrap.anim-stretch .cat-eyes-open { opacity: 0; }
+    .cat-wrap.anim-stretch .cat-eyes-happy { opacity: 1; }
+    .cat-wrap.anim-stretch .cat-ear-l { transform: rotate(-12deg) translateY(-2px); }
+    .cat-wrap.anim-stretch .cat-ear-r { transform: rotate(12deg) translateY(-2px); }
+
+    @keyframes catStretchBody {
+      0% { transform: scale(1, 1); }
+      25% { transform: scale(1.12, 0.88) translateY(3px); }
+      55% { transform: scale(0.9, 1.15) translateY(-4px); }
+      82% { transform: scale(0.94, 1.1) translateY(-2px); }
+      100% { transform: scale(1, 1); }
+    }
+
+    /* Idle Animation 2: Yawn */
+    .cat-wrap.anim-yawn .cat-head {
+      animation: catYawnHead 1.85s ease-in-out forwards;
+    }
+    .cat-wrap.anim-yawn .cat-eyes-open { opacity: 0; }
+    .cat-wrap.anim-yawn .cat-eyes-happy { opacity: 1; }
+    .cat-wrap.anim-yawn .cat-mouth-normal { opacity: 0; }
+    .cat-wrap.anim-yawn .cat-yawn-mouth {
+      transform-origin: 50px 59px;
+      animation: catYawnMouth 1.85s ease-in-out forwards;
+    }
+
+    @keyframes catYawnHead {
+      0%, 100% { transform: rotate(0deg) translateY(0); }
+      28%, 68% { transform: rotate(-7deg) translateY(-3px); }
+    }
+
+    @keyframes catYawnMouth {
+      0%, 100% { opacity: 0; transform: scale(0.2); }
+      25%, 70% { opacity: 1; transform: scale(1); }
+    }
+
+    /* Idle Animation 3: Lick Paw */
+    .cat-wrap.anim-lick .cat-head {
+      animation: catLickHead 1.95s ease-in-out forwards;
+    }
+    .cat-wrap.anim-lick .cat-lick-paw {
+      transform-origin: 37px 78px;
+      animation: catLickPaw 1.95s ease-in-out forwards;
+    }
+    .cat-wrap.anim-lick .cat-tongue {
+      transform-origin: 50px 58px;
+      animation: catTongue 1.95s ease-in-out forwards;
+    }
+
+    @keyframes catLickHead {
+      0%, 100% { transform: rotate(0deg); }
+      20%, 80% { transform: rotate(9deg) translate(2px, 2px); }
+    }
+
+    @keyframes catLickPaw {
+      0%, 100% { opacity: 0; transform: translate(0, 12px) rotate(0deg); }
+      15%, 85% { opacity: 1; transform: translate(4px, -6px) rotate(-18deg); }
+      35%, 55%, 73% { opacity: 1; transform: translate(6px, -9px) rotate(-24deg); }
+    }
+
+    @keyframes catTongue {
+      0%, 18%, 34%, 44%, 58%, 68%, 84%, 100% { opacity: 0; transform: scaleY(0.2); }
+      26%, 51%, 76% { opacity: 1; transform: scaleY(1.1); }
+    }
+
+    /* Toolbar Footer */
+    .toolbar {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 8px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 7px;
       flex-shrink: 0;
-      padding-top: 2px;
+      padding-top: 4px;
     }
 
     .tool-btn {
@@ -503,53 +688,162 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 3px;
+      gap: 2px;
       padding: 8px 4px;
-      border-radius: 16px;
-      border: 2px solid #ecd0b4;
-      background: var(--card-bg);
-      color: var(--text-main);
-      font-size: 11px;
-      font-weight: 700;
+      border-radius: 15px;
+      border: 1.5px solid rgba(197, 136, 82, 0.32);
+      background: linear-gradient(180deg, #fffdf9, #ffefe0);
+      color: var(--ink);
+      font-size: 11.5px;
+      font-weight: 800;
       cursor: pointer;
-      box-shadow: 0 4px 0 #dec0a2, 0 6px 10px rgba(122, 74, 38, 0.1);
-      transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.2s ease, background 0.2s ease;
+      box-shadow: 0 3px 0 rgba(180, 122, 72, 0.25), 0 4px 10px rgba(130, 82, 42, 0.08);
+      transition: transform 0.12s ease, opacity 0.15s ease, box-shadow 0.12s ease;
     }
 
     .tool-btn:active:not(:disabled) {
-      transform: translateY(3px);
-      box-shadow: 0 1px 0 #dec0a2;
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 rgba(180, 122, 72, 0.25);
     }
 
     .tool-btn:disabled {
       opacity: 0.45;
-      cursor: default;
-      box-shadow: 0 2px 0 #dec0a2;
+      cursor: not-allowed;
     }
 
-    .tool-btn .ico {
-      font-size: 18px;
+    .tool-icon { font-size: 18px; line-height: 1.1; }
+    .tool-label { line-height: 1.1; white-space: nowrap; }
+
+    .price-tag {
+      position: absolute;
+      top: -8px;
+      right: 4px;
+      background: linear-gradient(135deg, #ffe394, #f7b83c);
+      color: #6b3c09;
+      font-size: 10px;
+      font-weight: 900;
+      padding: 1.5px 6px;
+      border-radius: 999px;
+      border: 1.5px solid #fff8e6;
+      box-shadow: 0 2px 4px rgba(130, 82, 20, 0.2);
+      white-space: nowrap;
+    }
+
+    .price-tag.maxed {
+      background: #e2d5c8;
+      color: #7c6858;
+    }
+
+    /* Floating Layers (directly in body) */
+    .sky-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 40;
+      overflow: hidden;
+    }
+
+    .flying-bird {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 52px;
+      height: 36px;
+      pointer-events: none;
+      will-change: transform;
+      filter: drop-shadow(0 4px 6px rgba(120, 85, 60, 0.16));
+    }
+
+    .bird-wing {
+      transform-origin: 26px 18px;
+      animation: birdFlap 0.26s ease-in-out infinite alternate;
+    }
+
+    @keyframes birdFlap {
+      from { transform: rotate(-28deg) scaleY(1); }
+      to { transform: rotate(24deg) scaleY(0.7); }
+    }
+
+    .fx-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 6000;
+      overflow: hidden;
+    }
+
+    .flying-cat {
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      z-index: 6100;
+      will-change: transform;
+    }
+
+    .drag-ghost {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 68px;
+      height: 72px;
+      pointer-events: none;
+      z-index: 6500;
+      will-change: transform;
+      filter: drop-shadow(0 12px 16px rgba(95, 58, 30, 0.34));
+    }
+
+    .particle {
+      position: fixed;
+      pointer-events: none;
+      font-size: 16px;
       line-height: 1;
+      animation: floatFade 0.95s ease-out forwards;
     }
 
-    /* Мягкое всплывающее уведомление */
+    @keyframes floatFade {
+      0% { opacity: 1; transform: translate(-50%, -50%) scale(0.6); }
+      35% { opacity: 1; transform: translate(calc(-50% + var(--dx, 0px) * 0.4), calc(-50% - 22px)) scale(1.15); }
+      100% { opacity: 0; transform: translate(calc(-50% + var(--dx, 0px)), calc(-50% - 58px)) scale(0.8); }
+    }
+
+    .music-note {
+      position: fixed;
+      pointer-events: none;
+      font-size: 15px;
+      font-weight: 900;
+      color: #e87752;
+      text-shadow: 0 1px 3px rgba(255, 255, 255, 0.9);
+      animation: noteRise 1.3s ease-out forwards;
+    }
+
+    @keyframes noteRise {
+      0% { opacity: 0; transform: translate(-50%, 0) scale(0.6) rotate(-10deg); }
+      20% { opacity: 1; transform: translate(-50%, -12px) scale(1.1) rotate(8deg); }
+      100% { opacity: 0; transform: translate(calc(-50% + 14px), -44px) scale(0.85) rotate(-8deg); }
+    }
+
+    /* Toast */
     .toast {
       position: fixed;
-      top: 66px;
       left: 50%;
-      transform: translateX(-50%) translateY(-16px);
-      background: rgba(92, 58, 33, 0.92);
-      color: #fffaf4;
-      padding: 8px 16px;
+      bottom: calc(82px + var(--safe-bottom));
+      transform: translateX(-50%) translateY(16px);
+      background: rgba(74, 49, 35, 0.92);
+      color: #fff8f0;
+      padding: 9px 16px;
       border-radius: 999px;
       font-size: 13px;
-      font-weight: 600;
+      font-weight: 700;
+      white-space: nowrap;
+      max-width: 92vw;
+      overflow: hidden;
+      text-overflow: ellipsis;
       opacity: 0;
       pointer-events: none;
-      transition: opacity 0.25s ease, transform 0.25s ease;
-      z-index: 80;
-      white-space: nowrap;
-      box-shadow: 0 6px 16px rgba(92, 58, 33, 0.25);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 8000;
+      box-shadow: 0 6px 18px rgba(60, 35, 20, 0.26);
     }
 
     .toast.show {
@@ -557,21 +851,21 @@
       transform: translateX(-50%) translateY(0);
     }
 
-    /* Модальное окно победы */
+    /* Victory Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(74, 44, 24, 0.45);
-      backdrop-filter: blur(4px);
-      -webkit-backdrop-filter: blur(4px);
+      background: rgba(65, 42, 28, 0.42);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 20px;
+      padding: 18px;
+      z-index: 9000;
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.25s ease;
-      z-index: 100;
     }
 
     .modal-backdrop.open {
@@ -582,1339 +876,2340 @@
     .modal-card {
       width: 100%;
       max-width: 340px;
-      background: linear-gradient(180deg, #fffdf9 0%, #fff3e4 100%);
-      border: 3px solid #f0cfa8;
-      border-radius: 28px;
+      background: linear-gradient(180deg, #fffdf9, #fff2e2);
+      border: 2px solid #edc198;
+      border-radius: 26px;
       padding: 24px 20px 20px;
       text-align: center;
-      box-shadow: 0 18px 40px rgba(92, 58, 33, 0.28);
-      transform: scale(0.88);
-      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+      box-shadow: 0 18px 40px rgba(80, 44, 20, 0.25);
+      transform: scale(0.9);
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
     }
 
     .modal-backdrop.open .modal-card {
       transform: scale(1);
     }
 
-    .modal-emoji {
-      font-size: 48px;
-      line-height: 1.1;
-      margin-bottom: 6px;
+    .modal-emoji { font-size: 46px; line-height: 1; margin-bottom: 6px; }
+    .modal-title { margin: 0 0 6px; font-size: 23px; font-weight: 900; color: var(--ink); }
+    .modal-sub { margin: 0 0 14px; font-size: 14px; color: var(--ink-soft); font-weight: 600; }
+
+    .reward-box {
+      background: #fff8eb;
+      border: 1.5px solid #f2cf8d;
+      border-radius: 16px;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13.5px;
+      font-weight: 700;
     }
 
-    .modal-title {
-      margin: 0 0 6px;
-      font-size: 24px;
-      font-weight: 800;
-      color: var(--text-main);
+    .reward-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--ink);
     }
 
-    .modal-sub {
-      margin: 0 0 18px;
-      font-size: 14px;
-      color: var(--text-soft);
-      line-height: 1.4;
+    .reward-row.total {
+      border-top: 1px dashed #e6c080;
+      padding-top: 6px;
+      margin-top: 2px;
+      font-size: 15px;
+      font-weight: 900;
+      color: #9e590e;
     }
 
     .primary-btn {
       width: 100%;
-      padding: 14px 18px;
       border: none;
-      border-radius: 18px;
-      background: linear-gradient(180deg, #ff8fa0 0%, #ff6b81 100%);
-      color: #ffffff;
+      border-radius: 16px;
+      padding: 13px 18px;
       font-size: 16px;
-      font-weight: 800;
+      font-weight: 900;
+      color: #fff;
+      background: linear-gradient(135deg, #ff935c, #ff6c86);
+      box-shadow: 0 5px 0 #d6556e, 0 8px 18px rgba(235, 100, 115, 0.34);
       cursor: pointer;
-      box-shadow: 0 5px 0 #d94d63, 0 8px 18px rgba(255, 107, 129, 0.35);
-      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      transition: transform 0.12s ease;
     }
 
     .primary-btn:active {
       transform: translateY(3px);
-      box-shadow: 0 2px 0 #d94d63;
+      box-shadow: 0 2px 0 #d6556e;
     }
 
-    /* Ключевые кадры анимаций */
-    @keyframes tailWag {
-      0%, 100% { transform: rotate(0deg); }
-      50% { transform: rotate(10deg); }
+    /* Floating Audio Mixer Panel (mounted directly in <body>, ALWAYS on top) */
+    .audio-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 9700;
+      background: rgba(45, 28, 18, 0.12);
+      display: none;
     }
 
-    @keyframes catBlink {
-      0%, 45%, 51%, 100% { transform: scaleY(1); }
-      48% { transform: scaleY(0.1); }
+    .audio-backdrop.open {
+      display: block;
     }
 
-    @keyframes catHappyBounce {
-      from { transform: translateY(0) scale(1); }
-      to { transform: translateY(-6px) scale(1.06); }
+    .audio-panel {
+      position: fixed;
+      z-index: 9800;
+      width: 278px;
+      max-width: calc(100vw - 20px);
+      background: rgba(255, 252, 246, 0.98);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1.5px solid #e7b88c;
+      border-radius: 20px;
+      padding: 14px 15px 15px;
+      box-shadow: 0 14px 36px rgba(85, 48, 22, 0.26);
+      display: none;
+      flex-direction: column;
+      gap: 11px;
+      touch-action: pan-y;
     }
 
-    @keyframes catSelectedSway {
-      from { transform: translateY(-9px) scale(1.07) rotate(-2.5deg); }
-      to { transform: translateY(-12px) scale(1.09) rotate(2.5deg); }
+    .audio-panel.open {
+      display: flex;
+      animation: panelPop 0.18s ease-out;
     }
 
-    @keyframes houseBounce {
-      0% { transform: scale(1, 1); }
-      30% { transform: scale(1.08, 0.92); }
-      65% { transform: scale(0.96, 1.06); }
-      100% { transform: scale(1, 1); }
+    @keyframes panelPop {
+      from { opacity: 0; transform: translateY(-6px) scale(0.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
     }
 
-    @keyframes hintPulse {
-      0%, 100% { box-shadow: 0 0 0 2.5px rgba(255, 122, 138, 0.85); }
-      50% { box-shadow: 0 0 0 6px rgba(255, 122, 138, 0.25); }
+    .audio-panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 14px;
+      font-weight: 900;
+      color: var(--ink);
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(197, 136, 82, 0.22);
     }
 
-    @keyframes hintTargetPulse {
-      0%, 100% { box-shadow: 0 0 0 2.5px rgba(82, 196, 128, 0.9); background: rgba(212, 248, 224, 0.45); }
-      50% { box-shadow: 0 0 0 6px rgba(82, 196, 128, 0.25); background: rgba(212, 248, 224, 0.2); }
+    .audio-close-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: none;
+      background: #f6e4d2;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 900;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
 
-    /* Адаптация для компактных экранов по высоте */
-    @media (max-height: 670px) {
-      .app { padding: 6px 10px 8px; gap: 5px; }
-      .cat-house { width: 96px; height: 84px; }
-      .basket { width: 76px; height: 68px; }
-      .basket-svg { width: 68px; height: 34px; }
-      .cats-row { height: 50px; }
-      .cat-cell { height: 48px; }
-      .kitten { width: 42px; height: 46px; }
-      .shelf-slot { min-height: 66px; }
-      .tool-btn { padding: 6px 4px; font-size: 10px; }
+    .audio-row {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .audio-row-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .audio-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: none;
+      padding: 2px 0;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .audio-toggle.is-off {
+      opacity: 0.48;
+      text-decoration: line-through;
+    }
+
+    .audio-pct {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--ink-soft);
+      min-width: 34px;
+      text-align: right;
+    }
+
+    /* Custom finger-friendly range slider */
+    .audio-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: #eedcc9;
+      outline: none;
+      cursor: pointer;
+      touch-action: none;
+      margin: 4px 0;
+    }
+
+    .audio-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #fff;
+      border: 3px solid var(--slider-color, #ff8c5a);
+      box-shadow: 0 2px 6px rgba(100, 60, 30, 0.26);
+      cursor: pointer;
+      transition: transform 0.12s ease;
+    }
+
+    .audio-slider:active::-webkit-slider-thumb {
+      transform: scale(1.16);
+    }
+
+    .audio-slider::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #fff;
+      border: 3px solid var(--slider-color, #ff8c5a);
+      box-shadow: 0 2px 6px rgba(100, 60, 30, 0.26);
+      cursor: pointer;
     }
   </style>
 </head>
 <body>
   <div class="app">
-    <div class="bg-deco" aria-hidden="true">
-      <span></span><span></span><span></span>
-    </div>
-
-    <!-- Верхняя панель статуса -->
-    <header class="topbar">
-      <div class="badge-group">
-        <div class="pill">Уровень <span class="val" id="levelVal">1</span></div>
-        <div class="pill">Ходы <span class="val" id="movesVal">0</span></div>
+    <header class="hud">
+      <div class="hud-group">
+        <div class="pill pill-level" id="levelPill">Уровень 1</div>
+        <div class="pill pill-moves" id="movesPill">Ходы: 0</div>
       </div>
-      <button type="button" class="sound-btn" id="soundBtn" aria-label="Включить или выключить звук" title="Звук">
-        🔊
-      </button>
+      <div class="hud-group">
+        <div class="pill pill-fish" id="fishPill">🐟 <span id="fishCount">0</span></div>
+        <button class="icon-btn" id="muteBtn" aria-label="Включить или выключить звук" title="Звук">🔊</button>
+        <button class="icon-btn" id="mixerBtn" aria-label="Настройки звука" title="Микшер звука">🎵</button>
+      </div>
     </header>
 
-    <!-- Верхняя интерактивная зона: 2 корзинки (без надписей) и Кошкин домик по центру -->
-    <section class="top-stage" aria-label="Корзинки и Кошкин домик">
+    <section class="sanctuary" aria-label="Корзинки и Кошкин домик">
       <div class="basket-wrap">
-        <div class="basket" id="basket-0" data-basket="0" role="button" tabindex="0" aria-label="Левая корзинка">
-          <div class="basket-cat-slot" id="basketSlot-0"></div>
-          <svg class="basket-svg" viewBox="0 0 96 48" aria-hidden="true">
-            <path d="M10 14 L86 14 L76 42 Q74 46 68 46 L28 46 Q22 46 20 42 Z" fill="#dfa569" stroke="#8f582c" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M16 24 L80 24 M19 34 L77 34" stroke="#b5763e" stroke-width="2.5" stroke-linecap="round"/>
-            <path d="M30 14 L34 45 M48 14 L48 45 M66 14 L62 45" stroke="#b5763e" stroke-width="2.5" stroke-linecap="round"/>
-            <rect x="6" y="8" width="84" height="10" rx="5" fill="#ecc08c" stroke="#8f582c" stroke-width="3"/>
+        <div class="basket" id="basket0" data-basket="0" aria-label="Левая корзинка">
+          <div class="basket-slot" id="basketSlot0"></div>
+          <svg class="basket-svg" viewBox="0 0 110 56" aria-hidden="true">
+            <ellipse cx="55" cy="14" rx="46" ry="11" fill="#b77b43" stroke="#6f4320" stroke-width="3"/>
+            <path d="M11 16 Q16 50 55 52 Q94 50 99 16 Z" fill="#dfa569" stroke="#6f4320" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M17 25 Q55 34 93 25 M21 36 Q55 44 89 36" fill="none" stroke="#9b6232" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M32 18 L36 48 M55 20 L55 51 M78 18 L74 48" fill="none" stroke="#9b6232" stroke-width="2.2" stroke-linecap="round"/>
+            <ellipse cx="55" cy="15" rx="47" ry="9" fill="none" stroke="#f3c995" stroke-width="4"/>
+            <ellipse cx="55" cy="15" rx="47" ry="9" fill="none" stroke="#6f4320" stroke-width="2.4"/>
           </svg>
         </div>
       </div>
 
-      <div class="house-wrap">
-        <div class="cat-house" id="catHouse" aria-label="Кошкин домик">
-          <svg viewBox="0 0 140 122" aria-hidden="true">
-            <!-- Труба -->
-            <rect x="96" y="12" width="16" height="30" rx="3" fill="#d97b66" stroke="#7a3e2e" stroke-width="3"/>
-            <rect x="93" y="9" width="22" height="7" rx="3" fill="#e89480" stroke="#7a3e2e" stroke-width="3"/>
-            <!-- Стены домика -->
-            <rect x="22" y="54" width="96" height="62" rx="10" fill="#fff3df" stroke="#8f5b38" stroke-width="3.5"/>
-            <!-- Фундамент -->
-            <rect x="16" y="109" width="108" height="9" rx="4.5" fill="#d39b66" stroke="#8f5b38" stroke-width="3"/>
-            <!-- Крыша с черепицей -->
-            <path d="M10 58 L70 14 L130 58 Z" fill="#ef7d79" stroke="#7a3e2e" stroke-width="3.5" stroke-linejoin="round"/>
-            <path d="M24 55 Q35 62 46 55 Q58 62 70 55 Q82 62 94 55 Q106 62 116 55" fill="none" stroke="#c95a57" stroke-width="3" stroke-linecap="round"/>
-            <!-- Кошачьи ушки на крыше -->
-            <path d="M48 31 L42 15 L59 23 Z" fill="#ef7d79" stroke="#7a3e2e" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M92 31 L98 15 L81 23 Z" fill="#ef7d79" stroke="#7a3e2e" stroke-width="3" stroke-linejoin="round"/>
-            <!-- Круглое окошко на чердаке -->
-            <circle class="house-window-glow" cx="70" cy="41" r="8" fill="#ffe9a8" stroke="#7a3e2e" stroke-width="2.5"/>
-            <!-- Боковые окошки -->
-            <rect class="house-window-glow" x="30" y="68" width="18" height="18" rx="5" fill="#ffe9a8" stroke="#8f5b38" stroke-width="2.5"/>
-            <line x1="39" y1="68" x2="39" y2="86" stroke="#8f5b38" stroke-width="2"/>
-            <line x1="30" y1="77" x2="48" y2="77" stroke="#8f5b38" stroke-width="2"/>
-            <rect class="house-window-glow" x="92" y="68" width="18" height="18" rx="5" fill="#ffe9a8" stroke="#8f5b38" stroke-width="2.5"/>
-            <line x1="101" y1="68" x2="101" y2="86" stroke="#8f5b38" stroke-width="2"/>
-            <line x1="92" y1="77" x2="110" y2="77" stroke="#8f5b38" stroke-width="2"/>
-            <!-- Арочная дверца -->
-            <path d="M56 109 L56 80 A14 14 0 0 1 84 80 L84 109 Z" fill="#8b5533" stroke="#5c361d" stroke-width="3"/>
-            <path d="M60 109 L60 82 A10 10 0 0 1 80 82 L80 109 Z" fill="#5c361d" opacity="0.55"/>
-            <!-- Сердечко над дверью -->
-            <path d="M70 64 C70 61 65 60 65 63.5 C65 66 70 68.5 70 68.5 C70 68.5 75 66 75 63.5 C75 60 70 61 70 64 Z" fill="#ff7a8a"/>
+      <div class="house-zone">
+        <div class="house-box" id="catHouse">
+          <svg class="house-svg" viewBox="0 0 140 120" aria-hidden="true">
+            <!-- Chimney -->
+            <rect x="94" y="16" width="16" height="28" rx="3" fill="#d97b66" stroke="#5c3624" stroke-width="3"/>
+            <rect x="91" y="13" width="22" height="7" rx="3" fill="#f09a82" stroke="#5c3624" stroke-width="2.5"/>
+            <!-- Walls -->
+            <rect x="22" y="50" width="96" height="62" rx="10" fill="#fff5e4" stroke="#5c3624" stroke-width="3.2"/>
+            <!-- Roof -->
+            <path d="M10 58 L70 14 L130 58 Z" fill="#f27d72" stroke="#5c3624" stroke-width="3.4" stroke-linejoin="round"/>
+            <path d="M22 55 L70 21 L118 55" fill="none" stroke="#ffaea4" stroke-width="3.5" stroke-linecap="round"/>
+            <!-- Cat ears on roof -->
+            <path d="M52 25 L48 10 L62 18 Z" fill="#f27d72" stroke="#5c3624" stroke-width="2.8" stroke-linejoin="round"/>
+            <path d="M88 25 L92 10 L78 18 Z" fill="#f27d72" stroke="#5c3624" stroke-width="2.8" stroke-linejoin="round"/>
+            <!-- Attic Heart -->
+            <path d="M70 43 C65 37 59 41 62 46 C64 49 70 53 70 53 C70 53 76 49 78 46 C81 41 75 37 70 43 Z" fill="#ffe29a" stroke="#5c3624" stroke-width="2"/>
+            <!-- Windows -->
+            <circle class="house-win" cx="40" cy="76" r="10" fill="#ffe5a3" stroke="#5c3624" stroke-width="2.8"/>
+            <path d="M40 66 V86 M30 76 H50" stroke="#5c3624" stroke-width="1.8"/>
+            <circle class="house-win" cx="100" cy="76" r="10" fill="#ffe5a3" stroke="#5c3624" stroke-width="2.8"/>
+            <path d="M100 66 V86 M90 76 H110" stroke="#5c3624" stroke-width="1.8"/>
+            <!-- Arched Doorway -->
+            <path id="houseDoor" d="M56 112 V82 A14 14 0 0 1 84 82 V112 Z" fill="#7c4b30" stroke="#5c3624" stroke-width="3"/>
+            <path d="M60 112 V84 A10 10 0 0 1 80 84 V112 Z" fill="#5b331e"/>
+            <!-- Base step -->
+            <rect x="16" y="109" width="108" height="8" rx="4" fill="#d9a577" stroke="#5c3624" stroke-width="2.6"/>
           </svg>
-          <div class="house-door-anchor" id="houseDoorAnchor"></div>
-          <div class="house-chimney-anchor" id="houseChimneyAnchor"></div>
         </div>
-        <div class="house-counter" aria-label="Собрано семейств">
-          🏠 <span class="val" id="collectedVal">0</span>/<span id="totalVal">3</span>
-        </div>
+        <div class="house-counter" id="houseCounter">🏠 0 / 3</div>
       </div>
 
       <div class="basket-wrap">
-        <div class="basket" id="basket-1" data-basket="1" role="button" tabindex="0" aria-label="Правая корзинка">
-          <div class="basket-cat-slot" id="basketSlot-1"></div>
-          <svg class="basket-svg" viewBox="0 0 96 48" aria-hidden="true">
-            <path d="M10 14 L86 14 L76 42 Q74 46 68 46 L28 46 Q22 46 20 42 Z" fill="#dfa569" stroke="#8f582c" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M16 24 L80 24 M19 34 L77 34" stroke="#b5763e" stroke-width="2.5" stroke-linecap="round"/>
-            <path d="M30 14 L34 45 M48 14 L48 45 M66 14 L62 45" stroke="#b5763e" stroke-width="2.5" stroke-linecap="round"/>
-            <rect x="6" y="8" width="84" height="10" rx="5" fill="#ecc08c" stroke="#8f582c" stroke-width="3"/>
+        <div class="basket" id="basket1" data-basket="1" aria-label="Правая корзинка">
+          <div class="basket-slot" id="basketSlot1"></div>
+          <svg class="basket-svg" viewBox="0 0 110 56" aria-hidden="true">
+            <ellipse cx="55" cy="14" rx="46" ry="11" fill="#b77b43" stroke="#6f4320" stroke-width="3"/>
+            <path d="M11 16 Q16 50 55 52 Q94 50 99 16 Z" fill="#dfa569" stroke="#6f4320" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M17 25 Q55 34 93 25 M21 36 Q55 44 89 36" fill="none" stroke="#9b6232" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M32 18 L36 48 M55 20 L55 51 M78 18 L74 48" fill="none" stroke="#9b6232" stroke-width="2.2" stroke-linecap="round"/>
+            <ellipse cx="55" cy="15" rx="47" ry="9" fill="none" stroke="#f3c995" stroke-width="4"/>
+            <ellipse cx="55" cy="15" rx="47" ry="9" fill="none" stroke="#6f4320" stroke-width="2.4"/>
           </svg>
         </div>
       </div>
     </section>
 
-    <!-- Игровое поле с полками -->
-    <main class="board" id="board" aria-label="Полки с котятами"></main>
+    <main class="board-scroll" id="boardScroll">
+      <div class="board" id="board" aria-label="Полки с котятами"></div>
+    </main>
 
-    <!-- Нижняя панель инструментов -->
     <footer class="toolbar">
-      <button type="button" class="tool-btn" id="undoBtn">
-        <span class="ico">↩️</span>
-        <span>Отменить</span>
+      <button class="tool-btn" id="undoBtn">
+        <span class="tool-icon">↩️</span>
+        <span class="tool-label">Отменить</span>
       </button>
-      <button type="button" class="tool-btn" id="hintBtn">
-        <span class="ico">💡</span>
-        <span>Подсказка</span>
+      <button class="tool-btn" id="hintBtn">
+        <span class="tool-icon">💡</span>
+        <span class="tool-label">Подсказка</span>
       </button>
-      <button type="button" class="tool-btn" id="addShelfBtn">
-        <span class="ico">➕</span>
-        <span>+ Полка</span>
+      <button class="tool-btn" id="addShelfBtn">
+        <span class="price-tag" id="shelfPriceTag">25 🐟</span>
+        <span class="tool-icon">🪵</span>
+        <span class="tool-label">+ Полка</span>
       </button>
-      <button type="button" class="tool-btn" id="restartBtn">
-        <span class="ico">🔄</span>
-        <span>Заново</span>
+      <button class="tool-btn" id="restartBtn">
+        <span class="tool-icon">🔄</span>
+        <span class="tool-label">Заново</span>
       </button>
     </footer>
   </div>
 
-  <!-- Слой для анимации перелётов и частиц -->
-  <div class="flying-layer" id="flyingLayer" aria-hidden="true"></div>
-
-  <!-- Всплывающее уведомление -->
+  <!-- Layers directly inside <body> -->
+  <div class="sky-layer" id="skyLayer"></div>
+  <div class="fx-layer" id="fxLayer"></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <!-- Модальное окно победы -->
-  <div class="modal-backdrop" id="winModal" role="dialog" aria-modal="true" aria-labelledby="winTitle">
+  <!-- Victory Modal -->
+  <div class="modal-backdrop" id="winModal" aria-hidden="true">
     <div class="modal-card">
-      <div class="modal-emoji">🐾🏠✨</div>
+      <div class="modal-emoji">🏡🐾</div>
       <h2 class="modal-title" id="winTitle">Уровень пройден!</h2>
-      <p class="modal-sub" id="winSub">Все котята уютно устроились в своём домике!</p>
-      <button type="button" class="primary-btn" id="nextLevelBtn">Следующий уровень</button>
+      <p class="modal-sub" id="winSub">Все котята уютно устроились в домике</p>
+      <div class="reward-box" id="rewardBox"></div>
+      <button class="primary-btn" id="nextLevelBtn">Следующий уровень</button>
+    </div>
+  </div>
+
+  <!-- Floating Audio Mixer (directly in <body>, z-index 9700 / 9800) -->
+  <div class="audio-backdrop" id="audioBackdrop"></div>
+  <div class="audio-panel" id="audioPanel" role="dialog" aria-label="Настройки звука">
+    <div class="audio-panel-header">
+      <span>🎵 Настройки звука</span>
+      <button class="audio-close-btn" id="audioCloseBtn" aria-label="Закрыть">✕</button>
+    </div>
+
+    <div class="audio-row">
+      <div class="audio-row-top">
+        <button class="audio-toggle" data-channel="wind" id="toggleWind">🍃 Ветер</button>
+        <span class="audio-pct" id="pctWind">60%</span>
+      </div>
+      <input type="range" class="audio-slider" id="sliderWind" data-channel="wind" min="0" max="100" value="60" style="--slider-color:#68b89e" />
+    </div>
+
+    <div class="audio-row">
+      <div class="audio-row-top">
+        <button class="audio-toggle" data-channel="birds" id="toggleBirds">🐦 Птички</button>
+        <span class="audio-pct" id="pctBirds">70%</span>
+      </div>
+      <input type="range" class="audio-slider" id="sliderBirds" data-channel="birds" min="0" max="100" value="70" style="--slider-color:#5ba4d9" />
+    </div>
+
+    <div class="audio-row">
+      <div class="audio-row-top">
+        <button class="audio-toggle" data-channel="meows" id="toggleMeows">🐱 Мяуканье</button>
+        <span class="audio-pct" id="pctMeows">75%</span>
+      </div>
+      <input type="range" class="audio-slider" id="sliderMeows" data-channel="meows" min="0" max="100" value="75" style="--slider-color:#ff8c5a" />
+    </div>
+
+    <div class="audio-row">
+      <div class="audio-row-top">
+        <button class="audio-toggle" data-channel="sfx" id="toggleSfx">✨ Эффекты</button>
+        <span class="audio-pct" id="pctSfx">80%</span>
+      </div>
+      <input type="range" class="audio-slider" id="sliderSfx" data-channel="sfx" min="0" max="100" value="80" style="--slider-color:#e56b93" />
     </div>
   </div>
 
   <script>
-    (function () {
-      'use strict';
+  (function () {
+    'use strict';
 
-      /* =========================================================
-         1. БЕЗОПАСНОЕ ХРАНИЛИЩЕ И ЗВУК (с защитой try/catch)
-         ========================================================= */
-      const STORAGE_KEY = 'meow_sort_state_v2';
-
-      function safeReadStorage(key, fallback) {
+    /* ===== Safe Storage Wrapper ===== */
+    const Storage = {
+      get(key, fallback) {
         try {
           const raw = window.localStorage.getItem(key);
-          return raw ? JSON.parse(raw) : fallback;
+          return raw === null ? fallback : JSON.parse(raw);
         } catch (e) {
           return fallback;
         }
-      }
-
-      function safeWriteStorage(key, value) {
+      },
+      set(key, val) {
         try {
-          window.localStorage.setItem(key, JSON.stringify(value));
-        } catch (e) {
-          // Игнорируем в sandboxed iframe или приватном режиме
+          window.localStorage.setItem(key, JSON.stringify(val));
+        } catch (e) {}
+      }
+    };
+
+    /* ===== Safe PWA Icon & Manifest Generator ===== */
+    function initPWA() {
+      try {
+        function drawCatIcon(size) {
+          const c = document.createElement('canvas');
+          c.width = size;
+          c.height = size;
+          const ctx = c.getContext('2d');
+          if (!ctx) return null;
+          const s = size / 100;
+          ctx.scale(s, s);
+          // Rounded bg
+          const g = ctx.createLinearGradient(0, 0, 100, 100);
+          g.addColorStop(0, '#fff3df');
+          g.addColorStop(1, '#ffd4a8');
+          ctx.fillStyle = g;
+          ctx.beginPath();
+          ctx.moveTo(22, 0); ctx.lineTo(78, 0); ctx.quadraticCurveTo(100, 0, 100, 22);
+          ctx.lineTo(100, 78); ctx.quadraticCurveTo(100, 100, 78, 100);
+          ctx.lineTo(22, 100); ctx.quadraticCurveTo(0, 100, 0, 78);
+          ctx.lineTo(0, 22); ctx.quadraticCurveTo(0, 0, 22, 0);
+          ctx.closePath();
+          ctx.fill();
+
+          // Ears
+          ctx.fillStyle = '#ff9b54';
+          ctx.strokeStyle = '#5a3825';
+          ctx.lineWidth = 4;
+          ctx.lineJoin = 'round';
+          ctx.beginPath(); ctx.moveTo(24, 46); ctx.lineTo(20, 17); ctx.lineTo(44, 32); ctx.closePath(); ctx.fill(); ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(76, 46); ctx.lineTo(80, 17); ctx.lineTo(56, 32); ctx.closePath(); ctx.fill(); ctx.stroke();
+
+          // Head
+          ctx.beginPath();
+          ctx.ellipse(50, 58, 32, 27, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+
+          // Eyes
+          ctx.fillStyle = '#3d2518';
+          ctx.beginPath(); ctx.arc(38, 54, 4.6, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.arc(62, 54, 4.6, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#fff';
+          ctx.beginPath(); ctx.arc(36.5, 52.5, 1.6, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.arc(60.5, 52.5, 1.6, 0, Math.PI * 2); ctx.fill();
+
+          // Nose & smile
+          ctx.fillStyle = '#ff7b9c';
+          ctx.beginPath(); ctx.moveTo(50, 60); ctx.lineTo(45, 66); ctx.lineTo(55, 66); ctx.closePath(); ctx.fill();
+          ctx.strokeStyle = '#3d2518';
+          ctx.lineWidth = 3;
+          ctx.lineCap = 'round';
+          ctx.beginPath(); ctx.moveTo(43, 70); ctx.quadraticCurveTo(50, 76, 57, 70); ctx.stroke();
+
+          return c.toDataURL('image/png');
         }
+
+        const icon180 = drawCatIcon(180);
+        if (icon180) {
+          const appleLink = document.createElement('link');
+          appleLink.rel = 'apple-touch-icon';
+          appleLink.sizes = '180x180';
+          appleLink.href = icon180;
+          document.head.appendChild(appleLink);
+        }
+        const icon192 = drawCatIcon(192);
+        const icon512 = drawCatIcon(512);
+        if (icon192 && icon512 && typeof Blob !== 'undefined' && typeof URL !== 'undefined' && URL.createObjectURL) {
+          const manifest = {
+            name: 'Мяу-Сортировка',
+            short_name: 'Мяу-Сорт',
+            start_url: '.',
+            display: 'standalone',
+            background_color: '#fff4e6',
+            theme_color: '#fff4e6',
+            icons: [
+              { src: icon192, sizes: '192x192', type: 'image/png' },
+              { src: icon512, sizes: '512x512', type: 'image/png' }
+            ]
+          };
+          const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+          const mLink = document.createElement('link');
+          mLink.rel = 'manifest';
+          mLink.href = URL.createObjectURL(blob);
+          document.head.appendChild(mLink);
+        }
+      } catch (e) {}
+    }
+
+    /* ===== 10 Cute Kitten Definitions (compact viewBox 0 0 100 105) ===== */
+    const CATS = [
+      { id: 0, name: 'Персик', body: '#ff9b54', belly: '#ffe2c2', earIn: '#ffbe98', detail: 'stripes', accent: '#d96926', pitch: 640 },
+      { id: 1, name: 'Снежок', body: '#ffffff', belly: '#fff1f5', earIn: '#ffb6c9', detail: 'bow', accent: '#ff6f97', pitch: 760 },
+      { id: 2, name: 'Уголёк', body: '#494754', belly: '#696678', earIn: '#918ca1', detail: 'bell', accent: '#f7c948', pitch: 520 },
+      { id: 3, name: 'Облачко', body: '#89c7f7', belly: '#e3f4ff', earIn: '#c7e6ff', detail: 'star', accent: '#fff6b0', pitch: 710 },
+      { id: 4, name: 'Клубничка', body: '#ffa8c2', belly: '#ffe3ec', earIn: '#ffd1df', detail: 'heart', accent: '#ff5286', pitch: 800 },
+      { id: 5, name: 'Мята', body: '#7ed9be', belly: '#dcfaef', earIn: '#b5f0de', detail: 'spots', accent: '#48a68b', pitch: 690 },
+      { id: 6, name: 'Лаванда', body: '#bfa2f2', belly: '#efe6ff', earIn: '#dccbff', detail: 'paws', accent: '#fff7e8', pitch: 740 },
+      { id: 7, name: 'Карамелька', body: '#fff5e4', belly: '#fffaf0', earIn: '#f7c5a8', detail: 'calico', accent: '#e88b4f', pitch: 610 },
+      { id: 8, name: 'Лимончик', body: '#ffe066', belly: '#fff7c7', earIn: '#ffea99', detail: 'cheeks', accent: '#f29f24', pitch: 780 },
+      { id: 9, name: 'Какао', body: '#e8d0b5', belly: '#f7ebd9', earIn: '#87573b', detail: 'siamese', accent: '#754930', pitch: 570 }
+    ];
+
+    function buildCatSVG(colorId, uid) {
+      const c = CATS[colorId % CATS.length];
+      let extraHead = '';
+      let extraBody = '';
+      if (c.detail === 'stripes') {
+        extraHead = `<path d="M44 26 V33 M50 25 V34 M56 26 V33" stroke="${c.accent}" stroke-width="2.6" stroke-linecap="round"/>`;
+      } else if (c.detail === 'bow') {
+        extraHead = `<g transform="translate(65,26) rotate(16)"><ellipse cx="-5" cy="0" rx="5" ry="3.6" fill="${c.accent}" stroke="#5a3825" stroke-width="1.6"/><ellipse cx="5" cy="0" rx="5" ry="3.6" fill="${c.accent}" stroke="#5a3825" stroke-width="1.6"/><circle cx="0" cy="0" r="2.6" fill="#ff9bb6" stroke="#5a3825" stroke-width="1.4"/></g>`;
+      } else if (c.detail === 'bell') {
+        extraBody = `<path d="M35 67 Q50 74 65 67" fill="none" stroke="#e85858" stroke-width="4" stroke-linecap="round"/><circle cx="50" cy="73" r="4.3" fill="${c.accent}" stroke="#5a3825" stroke-width="1.8"/>`;
+      } else if (c.detail === 'star') {
+        extraHead = `<polygon points="50,27 52,31 56,31 53,34 54,38 50,35.5 46,38 47,34 44,31 48,31" fill="${c.accent}" stroke="#5a3825" stroke-width="1.2"/>`;
+      } else if (c.detail === 'heart') {
+        extraBody = `<path d="M50 78 C46 73 41 76 44 81 C46 84 50 87 50 87 C50 87 54 84 56 81 C59 76 54 73 50 78 Z" fill="${c.accent}"/>`;
+      } else if (c.detail === 'spots') {
+        extraHead = `<circle cx="33" cy="37" r="4.2" fill="${c.accent}" opacity="0.65"/><circle cx="67" cy="39" r="3.4" fill="${c.accent}" opacity="0.65"/>`;
+        extraBody = `<circle cx="38" cy="80" r="3.6" fill="${c.accent}" opacity="0.55"/><circle cx="63" cy="84" r="3" fill="${c.accent}" opacity="0.55"/>`;
+      } else if (c.detail === 'calico') {
+        extraHead = `<path d="M24 44 Q28 28 45 27 Q39 39 24 44 Z" fill="${c.accent}" opacity="0.88"/><path d="M75 45 Q73 33 61 29 Q64 41 75 45 Z" fill="#5e4942" opacity="0.82"/>`;
+      } else if (c.detail === 'cheeks') {
+        extraHead = `<path d="M26 47 H32 M26 52 H31 M68 47 H74 M69 52 H74" stroke="${c.accent}" stroke-width="2.2" stroke-linecap="round"/>`;
+      } else if (c.detail === 'siamese') {
+        extraHead = `<ellipse cx="50" cy="54" rx="14" ry="10" fill="${c.accent}" opacity="0.85"/>`;
       }
 
-      const Sound = {
-        ctx: null,
-        muted: false,
-        unlock: function () {
-          if (this.muted) return;
-          try {
-            const AudioCtx = window.AudioContext || window.webkitAudioContext;
-            if (!AudioCtx) return;
-            if (!this.ctx) {
-              this.ctx = new AudioCtx();
-            }
-            if (this.ctx.state === 'suspended') {
-              this.ctx.resume().catch(function () {});
-            }
-          } catch (e) {}
-        },
-        tone: function (freq, duration, type, volume, slideTo) {
-          if (this.muted) return;
-          try {
-            this.unlock();
-            if (!this.ctx) return;
-            const now = this.ctx.currentTime;
-            const osc = this.ctx.createOscillator();
-            const gain = this.ctx.createGain();
-            osc.type = type || 'sine';
-            osc.frequency.setValueAtTime(freq, now);
-            if (slideTo) {
-              osc.frequency.exponentialRampToValueAtTime(slideTo, now + duration);
-            }
-            gain.gain.setValueAtTime(0.0001, now);
-            gain.gain.exponentialRampToValueAtTime(volume || 0.12, now + 0.015);
-            gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
-            osc.connect(gain);
-            gain.connect(this.ctx.destination);
-            osc.start(now);
-            osc.stop(now + duration + 0.02);
-          } catch (e) {}
-        },
-        select: function () {
-          this.tone(520, 0.09, 'sine', 0.1, 660);
-        },
-        jump: function () {
-          this.tone(360, 0.14, 'triangle', 0.12, 620);
-        },
-        meow: function () {
-          this.tone(680, 0.12, 'sine', 0.1, 860);
-          setTimeout(() => this.tone(840, 0.16, 'sine', 0.09, 580), 90);
-        },
-        collect: function () {
-          const notes = [523.25, 659.25, 783.99, 1046.5];
-          notes.forEach((n, idx) => {
-            setTimeout(() => this.tone(n, 0.22, 'triangle', 0.11), idx * 75);
-          });
-        },
-        win: function () {
-          const notes = [523.25, 659.25, 783.99, 659.25, 1046.5];
-          notes.forEach((n, idx) => {
-            setTimeout(() => this.tone(n, 0.28, 'triangle', 0.13), idx * 105);
-          });
-        },
-        error: function () {
-          this.tone(240, 0.12, 'sine', 0.08, 190);
-        }
-      };
+      const eyeColor = c.id === 2 ? '#ffe07a' : '#3a2418';
+      const pawColor = c.detail === 'siamese' ? c.accent : (c.detail === 'paws' ? c.accent : c.body);
+      const earColor = c.detail === 'siamese' ? c.accent : c.body;
+      const delay = ((uid * 0.73) % 3.8).toFixed(2);
+      const tailDelay = ((uid * 0.51) % 2.4).toFixed(2);
 
-      /* =========================================================
-         2. 10 ВИДОВ ВЕКТОРНЫХ SVG-КОТЯТ
-         ========================================================= */
-      const CAT_TYPES = [
-        { id: 'ginger',   name: 'Рыжик',     body: '#f7a95c', dark: '#d4742c', inner: '#ffb5b5', belly: '#fff1de', feature: 'stripes' },
-        { id: 'white',    name: 'Снежка',    body: '#fffaf5', dark: '#d6c6b8', inner: '#ffb8c6', belly: '#ffffff', feature: 'bow' },
-        { id: 'black',    name: 'Уголёк',    body: '#48424d', dark: '#2d2830', inner: '#f09ba8', belly: '#625a69', feature: 'collar' },
-        { id: 'siamese',  name: 'Сиамка',    body: '#f4e3cb', dark: '#735340', inner: '#e5a39e', belly: '#fff7eb', feature: 'siamese' },
-        { id: 'gray',     name: 'Дымка',     body: '#a8b0bd', dark: '#77808f', inner: '#f5b0be', belly: '#dfe4ec', feature: 'heart' },
-        { id: 'calico',   name: 'Пёстрик',   body: '#fff5e8', dark: '#e68c45', inner: '#ffb5bd', belly: '#ffffff', feature: 'calico' },
-        { id: 'peach',    name: 'Персик',    body: '#ffc299', dark: '#e58e5c', inner: '#ff9eb0', belly: '#fff0e3', feature: 'star' },
-        { id: 'mint',     name: 'Мятка',     body: '#9ee0d2', dark: '#5db3a2', inner: '#ffb3c1', belly: '#e4faf5', feature: 'stripes' },
-        { id: 'lavender', name: 'Лаванда',   body: '#c9b3f0', dark: '#9478c9', inner: '#ffb8cc', belly: '#f2ebff', feature: 'bow' },
-        { id: 'choco',    name: 'Шоко',      body: '#9c6b4e', dark: '#6e452e', inner: '#e8a0a0', belly: '#d9b59c', feature: 'heart' }
-      ];
+      return `
+      <svg class="cat-svg" viewBox="0 0 100 105" aria-label="${c.name}">
+        <!-- Compact curled tail strictly inside x=4..96 -->
+        <path class="cat-tail" style="animation-delay:-${tailDelay}s" d="M72 86 C89 86 94 70 86 60 C82 55 77 60 80 65 C84 71 80 79 71 80" fill="none" stroke="${c.detail === 'siamese' ? c.accent : c.body}" stroke-width="8" stroke-linecap="round"/>
+        <path class="cat-tail" style="animation-delay:-${tailDelay}s" d="M72 86 C89 86 94 70 86 60 C82 55 77 60 80 65 C84 71 80 79 71 80" fill="none" stroke="#5a3825" stroke-width="2.4" stroke-linecap="round"/>
 
-      function getCatMeta(typeId) {
-        for (let i = 0; i < CAT_TYPES.length; i++) {
-          if (CAT_TYPES[i].id === typeId) return CAT_TYPES[i];
-        }
-        return CAT_TYPES[0];
-      }
+        <g class="cat-body-group">
+          <!-- Body -->
+          <ellipse cx="50" cy="80" rx="25" ry="19" fill="${c.body}" stroke="#5a3825" stroke-width="3"/>
+          <ellipse cx="50" cy="83" rx="15" ry="12" fill="${c.belly}"/>
+          ${extraBody}
 
-      function buildCatSVG(typeId) {
-        const c = getCatMeta(typeId);
-        let extra = '';
+          <!-- Front resting paws -->
+          <ellipse cx="38" cy="95" rx="7.5" ry="5.5" fill="${pawColor}" stroke="#5a3825" stroke-width="2.6"/>
+          <ellipse cx="62" cy="95" rx="7.5" ry="5.5" fill="${pawColor}" stroke="#5a3825" stroke-width="2.6"/>
 
-        if (c.feature === 'stripes') {
-          extra = `
-            <path d="M28 17 L28 24 M23 18 L24 23 M33 18 L32 23" stroke="${c.dark}" stroke-width="2.2" stroke-linecap="round"/>
-          `;
-        } else if (c.feature === 'bow') {
-          extra = `
-            <g transform="translate(41,17) rotate(22)">
-              <ellipse cx="-4.5" cy="0" rx="4.5" ry="3" fill="#ff6b8b" stroke="#6b3e26" stroke-width="1.3"/>
-              <ellipse cx="4.5" cy="0" rx="4.5" ry="3" fill="#ff6b8b" stroke="#6b3e26" stroke-width="1.3"/>
-              <circle cx="0" cy="0" r="2.2" fill="#ff9eb5" stroke="#6b3e26" stroke-width="1.2"/>
+          <!-- Head group (tracks bird & animates) -->
+          <g class="cat-head">
+            <!-- Ears -->
+            <g class="cat-ear-l">
+              <path d="M26 42 L22 15 L44 28 Z" fill="${earColor}" stroke="#5a3825" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M28 36 L26 22 L39 30 Z" fill="${c.earIn}"/>
             </g>
-          `;
-        } else if (c.feature === 'collar') {
-          extra = `
-            <path d="M18 41 Q28 46 38 41" fill="none" stroke="#ffcf56" stroke-width="3.5" stroke-linecap="round"/>
-            <circle cx="28" cy="44" r="3" fill="#ffd966" stroke="#8a5a18" stroke-width="1.2"/>
-          `;
-        } else if (c.feature === 'siamese') {
-          extra = `
-            <ellipse cx="28" cy="31" rx="11" ry="8" fill="${c.dark}" opacity="0.82"/>
-          `;
-        } else if (c.feature === 'heart') {
-          extra = `
-            <path d="M28 47 C28 45 24.5 44.2 24.5 46.8 C24.5 48.8 28 50.8 28 50.8 C28 50.8 31.5 48.8 31.5 46.8 C31.5 44.2 28 45 28 47 Z" fill="#ff7a8a"/>
-          `;
-        } else if (c.feature === 'calico') {
-          extra = `
-            <circle cx="17" cy="24" r="7" fill="#f39c4f" opacity="0.9"/>
-            <circle cx="40" cy="36" r="6" fill="#4f434a" opacity="0.85"/>
-          `;
-        } else if (c.feature === 'star') {
-          extra = `
-            <polygon points="28,16 29.6,19.4 33.4,19.9 30.6,22.5 31.3,26.2 28,24.4 24.7,26.2 25.4,22.5 22.6,19.9 26.4,19.4" fill="#ffe066" stroke="#c98a22" stroke-width="1"/>
-          `;
-        }
-
-        const earFill = c.feature === 'siamese' ? c.dark : c.body;
-        const eyeColor = c.id === 'black' ? '#ffe066' : '#332018';
-        const pupilColor = c.id === 'black' ? '#2d2830' : '#ffffff';
-
-        return `
-          <svg viewBox="0 0 60 64" aria-hidden="true">
-            <!-- Хвостик -->
-            <path class="cat-tail" d="M44 49 Q56 46 53 33" fill="none" stroke="${c.feature === 'siamese' ? c.dark : c.body}" stroke-width="5.5" stroke-linecap="round"/>
-            <path class="cat-tail" d="M44 49 Q56 46 53 33" fill="none" stroke="#6b4226" stroke-width="1.6" stroke-linecap="round" opacity="0.45"/>
-            <!-- Туловище -->
-            <ellipse cx="28" cy="48" rx="16" ry="13" fill="${c.body}" stroke="#6b4226" stroke-width="2.4"/>
-            <ellipse cx="28" cy="50" rx="9" ry="7.5" fill="${c.belly}" opacity="0.85"/>
-            <!-- Ушки -->
-            <path d="M13 24 L11 9 L24 18 Z" fill="${earFill}" stroke="#6b4226" stroke-width="2.4" stroke-linejoin="round"/>
-            <path d="M43 24 L45 9 L32 18 Z" fill="${earFill}" stroke="#6b4226" stroke-width="2.4" stroke-linejoin="round"/>
-            <path d="M14.5 21 L13.5 13 L21 18 Z" fill="${c.inner}"/>
-            <path d="M41.5 21 L42.5 13 L35 18 Z" fill="${c.inner}"/>
-            <!-- Голова -->
-            <ellipse cx="28" cy="29" rx="18" ry="15" fill="${c.body}" stroke="#6b4226" stroke-width="2.4"/>
-            ${extra}
-            <!-- Глазки (обычные) -->
-            <g class="cat-eyes-open">
-              <circle cx="21" cy="29" r="3.1" fill="${eyeColor}"/>
-              <circle cx="35" cy="29" r="3.1" fill="${eyeColor}"/>
-              <circle cx="20" cy="28" r="1.1" fill="${pupilColor}"/>
-              <circle cx="34" cy="28" r="1.1" fill="${pupilColor}"/>
+            <g class="cat-ear-r">
+              <path d="M74 42 L78 15 L56 28 Z" fill="${earColor}" stroke="#5a3825" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M72 36 L74 22 L61 30 Z" fill="${c.earIn}"/>
             </g>
-            <!-- Глазки (довольные) -->
+
+            <!-- Face base -->
+            <ellipse cx="50" cy="48" rx="27" ry="23" fill="${c.body}" stroke="#5a3825" stroke-width="3"/>
+            ${extraHead}
+
+            <!-- Blush cheeks -->
+            <ellipse cx="32" cy="54" rx="4.5" ry="2.6" fill="#ff96ad" opacity="0.55"/>
+            <ellipse cx="68" cy="54" rx="4.5" ry="2.6" fill="#ff96ad" opacity="0.55"/>
+
+            <!-- Open Eyes with movable pupils -->
+            <g class="cat-eyes-open" style="animation-delay:-${delay}s">
+              <circle cx="38" cy="47" r="5.3" fill="#ffffff" stroke="#5a3825" stroke-width="1.6"/>
+              <circle cx="62" cy="47" r="5.3" fill="#ffffff" stroke="#5a3825" stroke-width="1.6"/>
+              <g class="cat-pupil-l">
+                <circle cx="38" cy="47" r="3.4" fill="${eyeColor}"/>
+                <circle cx="36.8" cy="45.6" r="1.2" fill="#ffffff"/>
+              </g>
+              <g class="cat-pupil-r">
+                <circle cx="62" cy="47" r="3.4" fill="${eyeColor}"/>
+                <circle cx="60.8" cy="45.6" r="1.2" fill="#ffffff"/>
+              </g>
+            </g>
+
+            <!-- Happy / squinting eyes -->
             <g class="cat-eyes-happy">
-              <path d="M17.5 29.5 Q21 25.5 24.5 29.5" fill="none" stroke="#4a2c1d" stroke-width="2.3" stroke-linecap="round"/>
-              <path d="M31.5 29.5 Q35 25.5 38.5 29.5" fill="none" stroke="#4a2c1d" stroke-width="2.3" stroke-linecap="round"/>
+              <path d="M33 48 Q38 42 43 48" fill="none" stroke="${c.id === 2 ? '#ffe07a' : '#3a2418'}" stroke-width="2.8" stroke-linecap="round"/>
+              <path d="M57 48 Q62 42 67 48" fill="none" stroke="${c.id === 2 ? '#ffe07a' : '#3a2418'}" stroke-width="2.8" stroke-linecap="round"/>
             </g>
-            <!-- Румянец -->
-            <ellipse cx="15.5" cy="33" rx="3" ry="1.8" fill="#ff8fa3" opacity="0.65"/>
-            <ellipse cx="40.5" cy="33" rx="3" ry="1.8" fill="#ff8fa3" opacity="0.65"/>
-            <!-- Носик и ротик -->
-            <polygon points="26.2,32 29.8,32 28,34.4" fill="#ff758f"/>
-            <path d="M24.5 35.6 Q26.3 37.8 28 35.3 Q29.7 37.8 31.5 35.6" fill="none" stroke="#6b4226" stroke-width="1.8" stroke-linecap="round"/>
-            <!-- Лапки -->
-            <ellipse cx="20" cy="58" rx="4.5" ry="3" fill="${c.belly}" stroke="#6b4226" stroke-width="2"/>
-            <ellipse cx="36" cy="58" rx="4.5" ry="3" fill="${c.belly}" stroke="#6b4226" stroke-width="2"/>
-          </svg>
-        `;
+
+            <!-- Nose & normal mouth -->
+            <polygon points="50,52 46.5,56 53.5,56" fill="#ff7c9b"/>
+            <path class="cat-mouth-normal" d="M44 59 Q47 62 50 58.5 Q53 62 56 59" fill="none" stroke="${c.id === 2 ? '#f5d8b8' : '#4a2e1f'}" stroke-width="2.2" stroke-linecap="round"/>
+
+            <!-- Yawn mouth -->
+            <ellipse class="cat-yawn-mouth" cx="50" cy="60" rx="5.5" ry="6.8" fill="#ff738f" stroke="#5a3825" stroke-width="2"/>
+
+            <!-- Tongue for paw-licking -->
+            <ellipse class="cat-tongue" cx="50" cy="61" rx="3.4" ry="4.6" fill="#ff7c9b" stroke="#5a3825" stroke-width="1.4"/>
+
+            <!-- Whiskers -->
+            <path d="M21 51 L29 52 M21 56 L29 55 M79 51 L71 52 M79 56 L71 55" stroke="#5a3825" stroke-width="1.7" stroke-linecap="round" opacity="0.65"/>
+          </g>
+
+          <!-- Raised paw for licking -->
+          <g class="cat-lick-paw">
+            <ellipse cx="43" cy="70" rx="7" ry="5.5" fill="${pawColor}" stroke="#5a3825" stroke-width="2.4"/>
+            <circle cx="43" cy="70" r="2.2" fill="#ffb3c6"/>
+          </g>
+        </g>
+      </svg>`;
+    }
+
+    /* ===== Procedural Web Audio Soundscape ===== */
+    const DEFAULT_AUDIO = {
+      muted: false,
+      channels: {
+        wind: { on: true, vol: 60 },
+        birds: { on: true, vol: 70 },
+        meows: { on: true, vol: 75 },
+        sfx: { on: true, vol: 80 }
       }
+    };
 
-      /* =========================================================
-         3. СОСТОЯНИЕ ИГРЫ И ГЕНЕРАЦИЯ УРОВНЕЙ
-         ========================================================= */
-      const SHELF_CAP = 4;
+    const Sound = {
+      ctx: null,
+      master: null,
+      gains: {},
+      unlocked: false,
+      windStarted: false,
+      birdTimer: null,
+      meowTimer: null,
+      prefs: null,
 
-      const state = {
-        level: 1,
-        moves: 0,
-        shelves: [],         // Массив полок: каждая полка — массив строк (typeId)
-        baskets: [null, null], // 2 корзинки сверху, в каждой 1 котёнок или null
-        totalFamilies: 3,
-        collectedCount: 0,
-        selected: null,      // { kind: 'shelf', index: i } | { kind: 'basket', index: i } | null
-        history: [],         // Снимки для отмены
-        extraShelfUsed: false,
-        isAnimating: false,
-        hint: null,          // { from: {...}, to: {...} } — только по нажатию «Подсказка»
-        hintTimer: null      // Таймер автоотключения подсказки (3 сек)
-      };
+      init() {
+        const saved = Storage.get('meow_sort_audio_v2', null);
+        this.prefs = {
+          muted: saved ? !!saved.muted : DEFAULT_AUDIO.muted,
+          channels: {
+            wind: saved && saved.channels && saved.channels.wind ? { ...saved.channels.wind } : { ...DEFAULT_AUDIO.channels.wind },
+            birds: saved && saved.channels && saved.channels.birds ? { ...saved.channels.birds } : { ...DEFAULT_AUDIO.channels.birds },
+            meows: saved && saved.channels && saved.channels.meows ? { ...saved.channels.meows } : { ...DEFAULT_AUDIO.channels.meows },
+            sfx: saved && saved.channels && saved.channels.sfx ? { ...saved.channels.sfx } : { ...DEFAULT_AUDIO.channels.sfx }
+          }
+        };
+        this.syncUI();
+      },
 
-      // Ссылки на DOM
-      const boardEl = document.getElementById('board');
-      const levelValEl = document.getElementById('levelVal');
-      const movesValEl = document.getElementById('movesVal');
-      const collectedValEl = document.getElementById('collectedVal');
-      const totalValEl = document.getElementById('totalVal');
-      const soundBtn = document.getElementById('soundBtn');
-      const undoBtn = document.getElementById('undoBtn');
-      const hintBtn = document.getElementById('hintBtn');
-      const addShelfBtn = document.getElementById('addShelfBtn');
-      const restartBtn = document.getElementById('restartBtn');
-      const catHouseEl = document.getElementById('catHouse');
-      const houseDoorAnchor = document.getElementById('houseDoorAnchor');
-      const houseChimneyAnchor = document.getElementById('houseChimneyAnchor');
-      const flyingLayer = document.getElementById('flyingLayer');
-      const toastEl = document.getElementById('toast');
-      const winModal = document.getElementById('winModal');
-      const winTitle = document.getElementById('winTitle');
-      const winSub = document.getElementById('winSub');
-      const nextLevelBtn = document.getElementById('nextLevelBtn');
+      save() {
+        Storage.set('meow_sort_audio_v2', this.prefs);
+      },
 
-      let toastTimer = null;
-      function showToast(msg, duration) {
-        if (!toastEl) return;
-        toastEl.textContent = msg;
-        toastEl.classList.add('show');
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(function () {
-          toastEl.classList.remove('show');
-        }, duration || 2100);
-      }
-
-      /* Единая функция полного сброса подсказки */
-      function clearHint() {
-        if (state.hintTimer) {
-          clearTimeout(state.hintTimer);
-          state.hintTimer = null;
+      ensureContext() {
+        if (this.ctx) {
+          if (this.ctx.state === 'suspended' && !document.hidden) {
+            try { this.ctx.resume(); } catch (e) {}
+          }
+          return true;
         }
-        state.hint = null;
+        try {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return false;
+          this.ctx = new AC();
+          this.master = this.ctx.createGain();
+          this.master.gain.setValueAtTime(0.0001, this.ctx.currentTime);
+          this.master.connect(this.ctx.destination);
 
-        document.querySelectorAll('.hint-source, .hint-target').forEach(function (el) {
-          el.classList.remove('hint-source', 'hint-target');
-        });
-      }
-
-      function getLevelConfig(lvl) {
-        // Плавное усложнение от 3 до 10 цветов
-        const colors = Math.min(10, 2 + Math.ceil(lvl * 0.85));
-        const emptyShelves = colors <= 4 ? 2 : 2;
-        return { colors: colors, emptyShelves: emptyShelves };
-      }
-
-      function isShelfComplete(shelf) {
-        return shelf.length === SHELF_CAP &&
-          shelf[0] === shelf[1] &&
-          shelf[1] === shelf[2] &&
-          shelf[2] === shelf[3];
-      }
-
-      function generateLevel(lvl) {
-        const cfg = getLevelConfig(lvl);
-        const palette = CAT_TYPES.slice(0, cfg.colors).map(function (c) { return c.id; });
-
-        // Создаём пул по 4 котёнка каждого цвета и перемешиваем до валидной раскладки
-        let shelves = [];
-        for (let attempt = 0; attempt < 40; attempt++) {
-          const pool = [];
-          palette.forEach(function (id) {
-            for (let k = 0; k < SHELF_CAP; k++) pool.push(id);
+          ['wind', 'birds', 'meows', 'sfx'].forEach((ch) => {
+            const g = this.ctx.createGain();
+            g.gain.setValueAtTime(this.calcGain(ch), this.ctx.currentTime);
+            g.connect(this.master);
+            this.gains[ch] = g;
           });
 
-          // Перемешивание Фишера-Йетса
-          for (let i = pool.length - 1; i > 0; i--) {
-            const j = Math.floor(Math.random() * (i + 1));
-            const tmp = pool[i];
-            pool[i] = pool[j];
-            pool[j] = tmp;
-          }
+          // Smooth 1.5s fade in on first gesture
+          const targetMaster = this.prefs.muted ? 0.0001 : 1.0;
+          this.master.gain.exponentialRampToValueAtTime(targetMaster, this.ctx.currentTime + 1.5);
+          this.unlocked = true;
 
-          shelves = [];
-          for (let s = 0; s < cfg.colors; s++) {
-            shelves.push(pool.slice(s * SHELF_CAP, (s + 1) * SHELF_CAP));
-          }
-          for (let e = 0; e < cfg.emptyShelves; e++) {
-            shelves.push([]);
-          }
-
-          // Проверяем, чтобы на старте не было уже собранных полок
-          const hasCompleted = shelves.some(isShelfComplete);
-          if (!hasCompleted) break;
+          this.startWind();
+          this.scheduleAmbientBird();
+          this.scheduleAmbientMeow();
+          return true;
+        } catch (e) {
+          return false;
         }
+      },
 
-        state.level = lvl;
-        state.moves = 0;
-        state.shelves = shelves;
-        state.baskets = [null, null];
-        state.totalFamilies = cfg.colors;
-        state.collectedCount = 0;
-        state.selected = null;
-        state.history = [];
-        state.extraShelfUsed = false;
-        state.isAnimating = false;
-        clearHint();
+      calcGain(ch) {
+        const cfg = this.prefs.channels[ch];
+        if (!cfg || !cfg.on || cfg.vol <= 0) return 0.0001;
+        const norm = cfg.vol / 100;
+        const scale = ch === 'wind' ? 0.22 : (ch === 'birds' ? 0.35 : (ch === 'meows' ? 0.42 : 0.48));
+        return Math.max(0.0001, norm * scale);
+      },
 
-        safeWriteStorage(STORAGE_KEY, { level: state.level, muted: Sound.muted });
-        renderAll();
-      }
+      applyGains(rampSec) {
+        if (!this.ctx || !this.master) return;
+        const now = this.ctx.currentTime;
+        const dur = rampSec || 0.08;
+        try {
+          const m = this.prefs.muted ? 0.0001 : 1.0;
+          this.master.gain.cancelScheduledValues(now);
+          this.master.gain.setTargetAtTime(m, now, dur);
+          ['wind', 'birds', 'meows', 'sfx'].forEach((ch) => {
+            if (this.gains[ch]) {
+              this.gains[ch].gain.cancelScheduledValues(now);
+              this.gains[ch].gain.setTargetAtTime(this.calcGain(ch), now, dur);
+            }
+          });
+        } catch (e) {}
+      },
 
-      function cloneSnapshot() {
-        return {
-          shelves: state.shelves.map(function (s) { return s.slice(); }),
-          baskets: state.baskets.slice(),
-          collectedCount: state.collectedCount,
-          moves: state.moves
-        };
-      }
-
-      function pushHistory() {
-        state.history.push(cloneSnapshot());
-        if (state.history.length > 60) {
-          state.history.shift();
-        }
-      }
-
-      /* =========================================================
-         4. ПРАВИЛА ХОДОВ И ПОДСКАЗКА
-         ========================================================= */
-      function getRightGroupCount(shelf) {
-        if (!shelf || shelf.length === 0) return 0;
-        const top = shelf[shelf.length - 1];
-        let count = 0;
-        for (let i = shelf.length - 1; i >= 0; i--) {
-          if (shelf[i] === top) count++;
-          else break;
-        }
-        return count;
-      }
-
-      function getSelectedColor() {
-        if (!state.selected) return null;
-        if (state.selected.kind === 'shelf') {
-          const s = state.shelves[state.selected.index];
-          return s && s.length ? s[s.length - 1] : null;
-        }
-        if (state.selected.kind === 'basket') {
-          return state.baskets[state.selected.index];
+      createPanner(pan) {
+        if (this.ctx && typeof this.ctx.createStereoPanner === 'function') {
+          const p = this.ctx.createStereoPanner();
+          p.pan.setValueAtTime(Math.max(-1, Math.min(1, pan)), this.ctx.currentTime);
+          return p;
         }
         return null;
-      }
+      },
 
-      function canMoveToShelf(from, toShelfIdx) {
-        if (!from) return false;
-        if (from.kind === 'shelf' && from.index === toShelfIdx) return false;
-        const target = state.shelves[toShelfIdx];
-        if (!target || target.length >= SHELF_CAP) return false;
-        const color = from.kind === 'shelf'
-          ? state.shelves[from.index][state.shelves[from.index].length - 1]
-          : state.baskets[from.index];
-        if (!color) return false;
-        if (target.length === 0) return true;
-        return target[target.length - 1] === color;
-      }
+      startWind() {
+        if (this.windStarted || !this.ctx) return;
+        this.windStarted = true;
+        try {
+          const sr = this.ctx.sampleRate;
+          const len = sr * 4;
+          const buf = this.ctx.createBuffer(1, len, sr);
+          const data = buf.getChannelData(0);
+          // Pink/brown gentle noise with seamless crossfade
+          let b0 = 0, b1 = 0, b2 = 0, b3 = 0;
+          for (let i = 0; i < len; i++) {
+            const white = Math.random() * 2 - 1;
+            b0 = 0.997 * b0 + white * 0.029;
+            b1 = 0.985 * b1 + white * 0.032;
+            b2 = 0.950 * b2 + white * 0.048;
+            b3 = 0.850 * b3 + white * 0.095;
+            data[i] = (b0 + b1 + b2 + b3) * 0.42;
+          }
+          // Seamless fade at loop seam
+          const fade = Math.floor(sr * 0.25);
+          for (let i = 0; i < fade; i++) {
+            const t = i / fade;
+            data[i] = data[i] * t + data[len - fade + i] * (1 - t);
+          }
 
-      function canMoveToBasket(from, toBasketIdx) {
-        if (!from) return false;
-        if (from.kind === 'basket' && from.index === toBasketIdx) return false;
-        return state.baskets[toBasketIdx] === null;
-      }
+          const src = this.ctx.createBufferSource();
+          src.buffer = buf;
+          src.loop = true;
 
-      function findBestMove() {
-        const candidates = [];
+          const f1 = this.ctx.createBiquadFilter();
+          f1.type = 'bandpass';
+          f1.frequency.value = 340;
+          f1.Q.value = 0.8;
 
-        // 1. Ходы с полок и корзинок на полки
-        const sources = [];
-        state.shelves.forEach(function (s, idx) {
-          if (s.length > 0) sources.push({ kind: 'shelf', index: idx, color: s[s.length - 1], count: getRightGroupCount(s), len: s.length });
-        });
-        state.baskets.forEach(function (b, idx) {
-          if (b !== null) sources.push({ kind: 'basket', index: idx, color: b, count: 1, len: 1 });
-        });
+          const f2 = this.ctx.createBiquadFilter();
+          f2.type = 'lowpass';
+          f2.frequency.value = 680;
 
-        sources.forEach(function (src) {
-          state.shelves.forEach(function (dst, dstIdx) {
-            if (!canMoveToShelf(src, dstIdx)) return;
-            const free = SHELF_CAP - dst.length;
-            const moveCount = Math.min(src.count, free);
-            let score = 0;
+          const lfo = this.ctx.createOscillator();
+          lfo.type = 'sine';
+          lfo.frequency.value = 0.14;
+          const lfoGain = this.ctx.createGain();
+          lfoGain.gain.value = 135;
+          lfo.connect(lfoGain);
+          lfoGain.connect(f1.frequency);
 
-            if (dst.length > 0) {
-              // Объединение с таким же цветом
-              const dstGroup = getRightGroupCount(dst);
-              const willComplete = (dst.length + moveCount === SHELF_CAP) && (dstGroup === dst.length);
-              score += willComplete ? 100 : 50;
-              if (src.kind === 'basket') score += 18; // Полезно освобождать корзинку
-              if (src.kind === 'shelf' && src.count === src.len && dstGroup === dst.length && dst.length < src.len) {
-                score -= 40; // Не перекладывать большую чистую стопку на меньшую без нужды
-              }
-            } else {
-              // Перенос на пустую полку
-              if (src.kind === 'shelf' && src.count === src.len) {
-                return; // Бессмысленно переносить одноцветную полку на пустую
-              }
-              score += src.kind === 'basket' ? 12 : 20;
-            }
-            candidates.push({ from: { kind: src.kind, index: src.index }, to: { kind: 'shelf', index: dstIdx }, score: score });
+          src.connect(f1);
+          f1.connect(f2);
+          f2.connect(this.gains.wind);
+
+          src.start();
+          lfo.start();
+        } catch (e) {}
+      },
+
+      playBirdChirp(pan, loud) {
+        if (!this.ctx || this.prefs.muted || !this.prefs.channels.birds.on || this.prefs.channels.birds.vol <= 0) return;
+        try {
+          const now = this.ctx.currentTime;
+          const pattern = Math.floor(Math.random() * 5);
+          const base = 2400 + Math.random() * 1400;
+          const vol = loud ? 0.24 : 0.14;
+          const panner = this.createPanner(pan !== undefined ? pan : (Math.random() * 1.6 - 0.8));
+          const dest = panner || this.gains.birds;
+          if (panner) panner.connect(this.gains.birds);
+
+          const notes = [
+            [[0, base, base * 1.32, 0.11], [0.13, base * 1.15, base * 1.48, 0.12]],
+            [[0, base * 1.25, base * 0.92, 0.09], [0.11, base * 1.3, base * 0.96, 0.09], [0.22, base * 1.35, base * 1.5, 0.12]],
+            [[0, base, base * 1.4, 0.15]],
+            [[0, base * 0.95, base * 1.25, 0.08], [0.09, base * 1.2, base * 1.0, 0.08], [0.19, base * 1.1, base * 1.45, 0.14]],
+            [[0, base * 1.1, base * 1.35, 0.07], [0.08, base * 1.25, base * 1.52, 0.07], [0.17, base * 1.3, base * 1.08, 0.11]]
+          ][pattern];
+
+          notes.forEach(([off, fStart, fEnd, dur]) => {
+            const osc = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(fStart, now + off);
+            osc.frequency.exponentialRampToValueAtTime(fEnd, now + off + dur);
+            g.gain.setValueAtTime(0.0001, now + off);
+            g.gain.linearRampToValueAtTime(vol, now + off + dur * 0.25);
+            g.gain.exponentialRampToValueAtTime(0.0001, now + off + dur);
+            osc.connect(g);
+            g.connect(dest);
+            osc.start(now + off);
+            osc.stop(now + off + dur + 0.02);
           });
+        } catch (e) {}
+      },
 
-          // 2. Ходы с полки в пустую корзинку (если смешанная полка)
-          if (src.kind === 'shelf' && src.count < src.len) {
-            state.baskets.forEach(function (b, bIdx) {
-              if (b === null) {
-                candidates.push({ from: { kind: 'shelf', index: src.index }, to: { kind: 'basket', index: bIdx }, score: 8 });
-              }
+      scheduleAmbientBird() {
+        clearTimeout(this.birdTimer);
+        const delay = 2500 + Math.random() * 4000;
+        this.birdTimer = setTimeout(() => {
+          if (!document.hidden) this.playBirdChirp(undefined, false);
+          this.scheduleAmbientBird();
+        }, delay);
+      },
+
+      playMeow(colorId, kind) {
+        if (!this.ctx || this.prefs.muted || !this.prefs.channels.meows.on || this.prefs.channels.meows.vol <= 0) return;
+        try {
+          const now = this.ctx.currentTime;
+          const cat = CATS[(colorId || 0) % CATS.length];
+          const base = cat.pitch * (0.95 + Math.random() * 0.1);
+
+          if (kind === 'purr') {
+            const osc = this.ctx.createOscillator();
+            const lfo = this.ctx.createOscillator();
+            const lfoG = this.ctx.createGain();
+            const f = this.ctx.createBiquadFilter();
+            const g = this.ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(95 + (colorId % 4) * 8, now);
+            lfo.frequency.value = 24;
+            lfoG.gain.value = 0.09;
+            f.type = 'lowpass';
+            f.frequency.value = 260;
+            g.gain.setValueAtTime(0.001, now);
+            g.gain.linearRampToValueAtTime(0.18, now + 0.06);
+            g.gain.exponentialRampToValueAtTime(0.0001, now + 0.34);
+            lfo.connect(lfoG);
+            lfoG.connect(g.gain);
+            osc.connect(f);
+            f.connect(g);
+            g.connect(this.gains.meows);
+            osc.start(now); lfo.start(now);
+            osc.stop(now + 0.36); lfo.stop(now + 0.36);
+            return;
+          }
+
+          const dur = kind === 'short' ? 0.19 : (kind === 'yawn' ? 0.36 : 0.32);
+          const osc = this.ctx.createOscillator();
+          osc.type = 'sawtooth';
+          const f1 = this.ctx.createBiquadFilter();
+          f1.type = 'bandpass';
+          f1.Q.value = 4.2;
+          const f2 = this.ctx.createBiquadFilter();
+          f2.type = 'bandpass';
+          f2.Q.value = 5.0;
+          const g = this.ctx.createGain();
+
+          if (kind === 'yawn') {
+            osc.frequency.setValueAtTime(base * 1.15, now);
+            osc.frequency.exponentialRampToValueAtTime(base * 0.72, now + dur);
+            f1.frequency.setValueAtTime(1100, now);
+            f1.frequency.exponentialRampToValueAtTime(700, now + dur);
+            f2.frequency.setValueAtTime(2200, now);
+          } else {
+            osc.frequency.setValueAtTime(base * 0.86, now);
+            osc.frequency.exponentialRampToValueAtTime(base * 1.24, now + dur * 0.36);
+            osc.frequency.exponentialRampToValueAtTime(base * 0.78, now + dur);
+            f1.frequency.setValueAtTime(850, now);
+            f1.frequency.exponentialRampToValueAtTime(1650, now + dur * 0.4);
+            f1.frequency.exponentialRampToValueAtTime(920, now + dur);
+            f2.frequency.setValueAtTime(2100, now);
+            f2.frequency.exponentialRampToValueAtTime(2900, now + dur * 0.45);
+          }
+
+          const peak = kind === 'yawn' ? 0.1 : (kind === 'ambient' ? 0.14 : 0.22);
+          g.gain.setValueAtTime(0.0001, now);
+          g.gain.linearRampToValueAtTime(peak, now + dur * 0.2);
+          g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+
+          const merge = this.ctx.createGain();
+          osc.connect(f1); f1.connect(merge);
+          osc.connect(f2); f2.connect(merge);
+          merge.connect(g);
+          g.connect(this.gains.meows);
+
+          osc.start(now);
+          osc.stop(now + dur + 0.03);
+        } catch (e) {}
+      },
+
+      scheduleAmbientMeow() {
+        clearTimeout(this.meowTimer);
+        const delay = 6000 + Math.random() * 7000;
+        this.meowTimer = setTimeout(() => {
+          if (!document.hidden && !state.busy && !state.won) {
+            triggerRandomAmbientMeow();
+          }
+          this.scheduleAmbientMeow();
+        }, delay);
+      },
+
+      playSfx(name) {
+        if (!this.ctx || this.prefs.muted || !this.prefs.channels.sfx.on || this.prefs.channels.sfx.vol <= 0) return;
+        try {
+          const now = this.ctx.currentTime;
+          if (name === 'tap' || name === 'drop') {
+            const osc = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(name === 'tap' ? 320 : 250, now);
+            osc.frequency.exponentialRampToValueAtTime(name === 'tap' ? 460 : 170, now + 0.08);
+            g.gain.setValueAtTime(0.22, now);
+            g.gain.exponentialRampToValueAtTime(0.0001, now + 0.09);
+            osc.connect(g); g.connect(this.gains.sfx);
+            osc.start(now); osc.stop(now + 0.1);
+          } else if (name === 'blocked') {
+            const osc = this.ctx.createOscillator();
+            const g = this.ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(190, now);
+            osc.frequency.exponentialRampToValueAtTime(125, now + 0.12);
+            g.gain.setValueAtTime(0.22, now);
+            g.gain.exponentialRampToValueAtTime(0.0001, now + 0.13);
+            osc.connect(g); g.connect(this.gains.sfx);
+            osc.start(now); osc.stop(now + 0.14);
+          } else if (name === 'chime' || name === 'fish') {
+            const freqs = name === 'fish' ? [880, 1175] : [587, 740, 880, 1175];
+            freqs.forEach((fr, idx) => {
+              const osc = this.ctx.createOscillator();
+              const g = this.ctx.createGain();
+              osc.type = 'sine';
+              const t = now + idx * 0.065;
+              osc.frequency.setValueAtTime(fr, t);
+              g.gain.setValueAtTime(0.0001, t);
+              g.gain.linearRampToValueAtTime(0.18, t + 0.015);
+              g.gain.exponentialRampToValueAtTime(0.0001, t + 0.24);
+              osc.connect(g); g.connect(this.gains.sfx);
+              osc.start(t); osc.stop(t + 0.26);
+            });
+          } else if (name === 'win') {
+            const freqs = [523.25, 659.25, 783.99, 1046.5, 1318.5];
+            freqs.forEach((fr, idx) => {
+              const osc = this.ctx.createOscillator();
+              const g = this.ctx.createGain();
+              osc.type = 'triangle';
+              const t = now + idx * 0.09;
+              osc.frequency.setValueAtTime(fr, t);
+              g.gain.setValueAtTime(0.0001, t);
+              g.gain.linearRampToValueAtTime(0.22, t + 0.02);
+              g.gain.exponentialRampToValueAtTime(0.0001, t + 0.42);
+              osc.connect(g); g.connect(this.gains.sfx);
+              osc.start(t); osc.stop(t + 0.45);
             });
           }
-        });
+        } catch (e) {}
+      },
 
-        if (candidates.length === 0) return null;
-        candidates.sort(function (a, b) { return b.score - a.score; });
-        return candidates[0];
+      setChannelVol(ch, val) {
+        this.ensureContext();
+        const v = Math.max(0, Math.min(100, Number(val) || 0));
+        this.prefs.channels[ch].vol = v;
+        this.prefs.channels[ch].on = v > 0;
+        if (v > 0 && this.prefs.muted) this.prefs.muted = false;
+        this.applyGains(0.04);
+        this.save();
+        this.syncUI();
+      },
+
+      toggleChannel(ch) {
+        this.ensureContext();
+        const cfg = this.prefs.channels[ch];
+        cfg.on = !cfg.on;
+        if (cfg.on && cfg.vol === 0) cfg.vol = 60;
+        if (cfg.on && this.prefs.muted) this.prefs.muted = false;
+        this.applyGains(0.06);
+        this.save();
+        this.syncUI();
+        if (cfg.on) this.previewChannel(ch);
+      },
+
+      toggleMute() {
+        this.ensureContext();
+        this.prefs.muted = !this.prefs.muted;
+        this.applyGains(0.08);
+        this.save();
+        this.syncUI();
+      },
+
+      previewChannel(ch) {
+        if (ch === 'birds') this.playBirdChirp(0, true);
+        else if (ch === 'meows') this.playMeow(Math.floor(Math.random() * CATS.length), 'short');
+        else if (ch === 'sfx') this.playSfx('chime');
+      },
+
+      syncUI() {
+        const muteBtn = document.getElementById('muteBtn');
+        if (muteBtn) muteBtn.textContent = this.prefs.muted ? '🔇' : '🔊';
+        const map = [
+          ['wind', 'Wind', '#68b89e'],
+          ['birds', 'Birds', '#5ba4d9'],
+          ['meows', 'Meows', '#ff8c5a'],
+          ['sfx', 'Sfx', '#e56b93']
+        ];
+        map.forEach(([ch, cap, col]) => {
+          const cfg = this.prefs.channels[ch];
+          const eff = cfg.on ? cfg.vol : 0;
+          const slider = document.getElementById('slider' + cap);
+          const pct = document.getElementById('pct' + cap);
+          const tog = document.getElementById('toggle' + cap);
+          if (slider) {
+            slider.value = eff;
+            slider.style.background = `linear-gradient(to right, ${col} 0%, ${col} ${eff}%, #eedcc9 ${eff}%, #eedcc9 100%)`;
+          }
+          if (pct) pct.textContent = eff + '%';
+          if (tog) tog.classList.toggle('is-off', !cfg.on || eff === 0);
+        });
+      }
+    };
+
+    /* ===== Core Game Rules (Middle-of-Shelf Sorting) ===== */
+    function movableIndices(shelf) {
+      const n = shelf.length;
+      if (n === 0) return [];
+      if (n === 1) return [0];
+      if (n === 2) return [0, 1];
+      if (n === 3) return [1];
+      return [1, 2];
+    }
+
+    function isSlotMovable(shelf, idx) {
+      return movableIndices(shelf).includes(idx);
+    }
+
+    function canDropOnShelf(shelf, color) {
+      const n = shelf.length;
+      if (n === 0) return true;
+      if (n >= 4) return false;
+      const mids = movableIndices(shelf);
+      return mids.some((i) => shelf[i] === color);
+    }
+
+    function isPureShelf(shelf) {
+      return shelf.length > 0 && shelf.every((c) => c === shelf[0]);
+    }
+
+    /* ===== Solver for Guaranteed Solvable Generation & On-Demand Hint ===== */
+    function solvePuzzle(initShelves, initBaskets, allowBaskets, maxNodes) {
+      function cloneMove(sh, bk, m) {
+        const ns = sh.map((s) => s.slice());
+        const nb = bk.slice();
+        let c;
+        if (m.st === 's') {
+          c = ns[m.si].splice(m.ss, 1)[0];
+        } else {
+          c = nb[m.si];
+          nb[m.si] = null;
+        }
+        if (m.dt === 's') {
+          const pos = Math.floor(ns[m.di].length / 2);
+          ns[m.di].splice(pos, 0, c);
+          if (ns[m.di].length === 4 && ns[m.di].every((x) => x === c)) {
+            ns[m.di] = [];
+          }
+        } else {
+          nb[m.di] = c;
+        }
+        return { sh: ns, bk: nb };
       }
 
-      /* =========================================================
-         5. ОТРИСОВКА ИНТЕРФЕЙСА
-         ========================================================= */
-      function renderAll() {
-        levelValEl.textContent = String(state.level);
-        movesValEl.textContent = String(state.moves);
-        collectedValEl.textContent = String(state.collectedCount);
-        totalValEl.textContent = String(state.totalFamilies);
+      function heuristic(sh, bk) {
+        let rem = 0;
+        let bonus = 0;
+        for (let i = 0; i < sh.length; i++) {
+          const s = sh[i];
+          rem += s.length;
+          if (s.length === 0) bonus += 4;
+          else if (isPureShelf(s)) bonus += s.length * s.length * 2;
+          else {
+            const mids = movableIndices(s);
+            if (mids.length === 2 && s[mids[0]] === s[mids[1]]) bonus += 3;
+          }
+        }
+        let bCount = 0;
+        for (let i = 0; i < bk.length; i++) if (bk[i] !== null) { rem++; bCount++; }
+        return rem * 10 - bonus + bCount * 6;
+      }
 
-        undoBtn.disabled = state.history.length === 0 || state.isAnimating;
-        addShelfBtn.disabled = state.extraShelfUsed || state.isAnimating;
+      function keyOf(sh, bk) {
+        const sPart = sh.map((s) => s.join(',')).sort().join('|');
+        const bPart = bk.map((b) => (b === null ? -1 : b)).sort((a, b) => a - b).join(',');
+        return sPart + '#' + bPart;
+      }
 
-        // Отрисовка корзинок (без автоматической подсветки допустимых целей)
-        for (let b = 0; b < 2; b++) {
-          const basketEl = document.getElementById('basket-' + b);
-          const slotEl = document.getElementById('basketSlot-' + b);
-          if (!basketEl || !slotEl) continue;
+      // Simple binary min-heap
+      const heap = [];
+      function push(node) {
+        heap.push(node);
+        let i = heap.length - 1;
+        while (i > 0) {
+          const p = (i - 1) >> 1;
+          if (heap[p].f <= heap[i].f) break;
+          const tmp = heap[p]; heap[p] = heap[i]; heap[i] = tmp;
+          i = p;
+        }
+      }
+      function pop() {
+        const top = heap[0];
+        const last = heap.pop();
+        if (heap.length > 0) {
+          heap[0] = last;
+          let i = 0;
+          while (true) {
+            let l = (i << 1) + 1, r = l + 1, best = i;
+            if (l < heap.length && heap[l].f < heap[best].f) best = l;
+            if (r < heap.length && heap[r].f < heap[best].f) best = r;
+            if (best === i) break;
+            const tmp = heap[i]; heap[i] = heap[best]; heap[best] = tmp;
+            i = best;
+          }
+        }
+        return top;
+      }
 
-          const isSelected = state.selected && state.selected.kind === 'basket' && state.selected.index === b;
-          const isHintFrom = state.hint && state.hint.from.kind === 'basket' && state.hint.from.index === b;
-          const isHintTo = state.hint && state.hint.to.kind === 'basket' && state.hint.to.index === b;
+      const visited = new Map();
+      const startKey = keyOf(initShelves, initBaskets);
+      visited.set(startKey, 0);
+      push({ f: heuristic(initShelves, initBaskets), g: 0, sh: initShelves, bk: initBaskets, firstMove: null });
 
-          basketEl.classList.toggle('hint-source', Boolean(isHintFrom));
-          basketEl.classList.toggle('hint-target', Boolean(isHintTo));
+      let nodes = 0;
+      while (heap.length > 0 && nodes < maxNodes) {
+        const cur = pop();
+        const done = cur.sh.every((s) => s.length === 0) && cur.bk.every((b) => b === null);
+        if (done) return cur.firstMove || true;
+        nodes++;
 
-          const catType = state.baskets[b];
-          if (catType) {
-            slotEl.innerHTML = '<div class="kitten' + (isSelected ? ' selected' : '') + '">' + buildCatSVG(catType) + '</div>';
-          } else {
-            slotEl.innerHTML = '';
+        const emptyShelfIdx = cur.sh.findIndex((s) => s.length === 0);
+
+        // Moves from shelves
+        for (let i = 0; i < cur.sh.length; i++) {
+          const s = cur.sh[i];
+          if (s.length === 0) continue;
+          const mids = movableIndices(s);
+          const triedColors = new Set();
+          for (let mi = 0; mi < mids.length; mi++) {
+            const slot = mids[mi];
+            const c = s[slot];
+            if (triedColors.has(c)) continue;
+            triedColors.add(c);
+
+            for (let j = 0; j < cur.sh.length; j++) {
+              if (i === j) continue;
+              const t = cur.sh[j];
+              if (t.length === 0) {
+                if (j !== emptyShelfIdx) continue;
+                if (isPureShelf(s)) continue;
+              }
+              if (canDropOnShelf(t, c)) {
+                if (isPureShelf(s) && isPureShelf(t) && s.length > t.length) continue;
+                const move = { st: 's', si: i, ss: slot, dt: 's', di: j };
+                const next = cloneMove(cur.sh, cur.bk, move);
+                const k = keyOf(next.sh, next.bk);
+                const ng = cur.g + 1;
+                if (!visited.has(k) || visited.get(k) > ng) {
+                  visited.set(k, ng);
+                  push({ f: ng + heuristic(next.sh, next.bk), g: ng, sh: next.sh, bk: next.bk, firstMove: cur.firstMove || move });
+                }
+              }
+            }
+
+            if (allowBaskets) {
+              const emptyB = cur.bk.findIndex((b) => b === null);
+              if (emptyB !== -1 && !isPureShelf(s)) {
+                const move = { st: 's', si: i, ss: slot, dt: 'b', di: emptyB };
+                const next = cloneMove(cur.sh, cur.bk, move);
+                const k = keyOf(next.sh, next.bk);
+                const ng = cur.g + 1;
+                if (!visited.has(k) || visited.get(k) > ng) {
+                  visited.set(k, ng);
+                  push({ f: ng + heuristic(next.sh, next.bk), g: ng, sh: next.sh, bk: next.bk, firstMove: cur.firstMove || move });
+                }
+              }
+            }
           }
         }
 
-        // Отрисовка полок (визуально выделяются только выбранные котята; подсказка — только по кнопке)
-        boardEl.classList.toggle('compact', state.shelves.length > 8);
-        boardEl.innerHTML = '';
-
-        state.shelves.forEach(function (shelf, idx) {
-          const slot = document.createElement('div');
-          slot.className = 'shelf-slot';
-          slot.dataset.shelf = String(idx);
-
-          const isSelected = state.selected && state.selected.kind === 'shelf' && state.selected.index === idx;
-          const isHintFrom = state.hint && state.hint.from.kind === 'shelf' && state.hint.from.index === idx;
-          const isHintTo = state.hint && state.hint.to.kind === 'shelf' && state.hint.to.index === idx;
-
-          if (isHintFrom) slot.classList.add('hint-source');
-          if (isHintTo) slot.classList.add('hint-target');
-
-          const row = document.createElement('div');
-          row.className = 'cats-row';
-
-          const groupCount = isSelected ? getRightGroupCount(shelf) : 0;
-          const selStart = shelf.length - groupCount;
-
-          for (let c = 0; c < SHELF_CAP; c++) {
-            const cell = document.createElement('div');
-            cell.className = 'cat-cell';
-            cell.dataset.cell = String(c);
-
-            if (c < shelf.length) {
-              const kitten = document.createElement('div');
-              kitten.className = 'kitten';
-              if (isSelected && c >= selStart) {
-                kitten.classList.add('selected');
+        // Moves from baskets
+        for (let bi = 0; bi < cur.bk.length; bi++) {
+          const c = cur.bk[bi];
+          if (c === null) continue;
+          for (let j = 0; j < cur.sh.length; j++) {
+            const t = cur.sh[j];
+            if (t.length === 0 && j !== emptyShelfIdx) continue;
+            if (canDropOnShelf(t, c)) {
+              const move = { st: 'b', si: bi, ss: 0, dt: 's', di: j };
+              const next = cloneMove(cur.sh, cur.bk, move);
+              const k = keyOf(next.sh, next.bk);
+              const ng = cur.g + 1;
+              if (!visited.has(k) || visited.get(k) > ng) {
+                visited.set(k, ng);
+                push({ f: ng + heuristic(next.sh, next.bk), g: ng, sh: next.sh, bk: next.bk, firstMove: cur.firstMove || move });
               }
-              kitten.innerHTML = buildCatSVG(shelf[c]);
-              cell.appendChild(kitten);
             }
-            row.appendChild(cell);
           }
+        }
+      }
+      return null;
+    }
 
-          const plank = document.createElement('div');
-          plank.className = 'wood-plank';
+    function colorsForLevel(lvl) {
+      if (lvl <= 1) return 3;
+      if (lvl === 2) return 4;
+      if (lvl <= 4) return 5;
+      if (lvl <= 7) return 6;
+      if (lvl <= 10) return 7;
+      if (lvl <= 14) return 8;
+      if (lvl <= 19) return 9;
+      return 10;
+    }
 
-          slot.appendChild(row);
-          slot.appendChild(plank);
-          boardEl.appendChild(slot);
+    function generateSolvableLevel(lvl) {
+      const numColors = colorsForLevel(lvl);
+      const chosenColors = [];
+      const allIds = CATS.map((c) => c.id);
+      // Deterministic variety per level while keeping all 10 cats rotating
+      for (let i = allIds.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const tmp = allIds[i]; allIds[i] = allIds[j]; allIds[j] = tmp;
+      }
+      for (let i = 0; i < numColors; i++) chosenColors.push(allIds[i]);
+
+      for (let attempt = 0; attempt < 24; attempt++) {
+        const pool = [];
+        chosenColors.forEach((c) => { pool.push(c, c, c, c); });
+        for (let i = pool.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const tmp = pool[i]; pool[i] = pool[j]; pool[j] = tmp;
+        }
+        const shelves = [];
+        for (let i = 0; i < numColors; i++) {
+          shelves.push(pool.slice(i * 4, i * 4 + 4));
+        }
+        if (shelves.some((s) => isPureShelf(s))) continue;
+        shelves.push([], []);
+        // Verify strictly solvable WITHOUT baskets or extra shelves!
+        if (solvePuzzle(shelves, [null, null], false, 900)) {
+          return { shelves, totalFamilies: numColors };
+        }
+      }
+
+      // Guaranteed fallback layout (interleaved solvable pattern)
+      const shelves = [];
+      for (let i = 0; i < numColors; i++) {
+        const a = chosenColors[i];
+        const b = chosenColors[(i + 1) % numColors];
+        shelves.push([a, b, a, b]);
+      }
+      shelves.push([], []);
+      return { shelves, totalFamilies: numColors };
+    }
+
+    /* ===== Game State ===== */
+    const SHELF_PRICES = [25, 40];
+    let catUidCounter = 1;
+
+    const state = {
+      level: Storage.get('meow_sort_level_v2', 1),
+      fish: Storage.get('meow_sort_fish_v2', 0),
+      shelves: [],        // Array of arrays of { uid, color }
+      initialShelves: [], // Snapshot of color arrays for Restart
+      baskets: [null, null], // Each null or { uid, color }
+      totalFamilies: 3,
+      completedFamilies: 0,
+      extraShelvesBought: 0,
+      moves: 0,
+      history: [],
+      selected: null,     // { type: 's'|'b', index, slot }
+      hint: null,         // { st, si, ss, dt, di }
+      hintTimer: null,
+      busy: false,
+      won: false
+    };
+
+    /* ===== DOM Refs ===== */
+    const elBoard = document.getElementById('board');
+    const elLevelPill = document.getElementById('levelPill');
+    const elMovesPill = document.getElementById('movesPill');
+    const elFishPill = document.getElementById('fishPill');
+    const elFishCount = document.getElementById('fishCount');
+    const elHouse = document.getElementById('catHouse');
+    const elHouseCounter = document.getElementById('houseCounter');
+    const elBasket0 = document.getElementById('basket0');
+    const elBasket1 = document.getElementById('basket1');
+    const elBasketSlot0 = document.getElementById('basketSlot0');
+    const elBasketSlot1 = document.getElementById('basketSlot1');
+    const elUndoBtn = document.getElementById('undoBtn');
+    const elHintBtn = document.getElementById('hintBtn');
+    const elAddShelfBtn = document.getElementById('addShelfBtn');
+    const elShelfPriceTag = document.getElementById('shelfPriceTag');
+    const elRestartBtn = document.getElementById('restartBtn');
+    const elFxLayer = document.getElementById('fxLayer');
+    const elSkyLayer = document.getElementById('skyLayer');
+    const elToast = document.getElementById('toast');
+    const elWinModal = document.getElementById('winModal');
+    const elWinTitle = document.getElementById('winTitle');
+    const elWinSub = document.getElementById('winSub');
+    const elRewardBox = document.getElementById('rewardBox');
+    const elNextLevelBtn = document.getElementById('nextLevelBtn');
+    const elMuteBtn = document.getElementById('muteBtn');
+    const elMixerBtn = document.getElementById('mixerBtn');
+    const elAudioBackdrop = document.getElementById('audioBackdrop');
+    const elAudioPanel = document.getElementById('audioPanel');
+    const elAudioCloseBtn = document.getElementById('audioCloseBtn');
+
+    /* ===== Toast ===== */
+    let toastTimer = null;
+    function showToast(msg, ms) {
+      elToast.textContent = msg;
+      elToast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        elToast.classList.remove('show');
+      }, ms || 2200);
+    }
+
+    /* ===== Hint Management (STRICTLY on-demand) ===== */
+    function clearHint() {
+      if (state.hintTimer) {
+        clearTimeout(state.hintTimer);
+        state.hintTimer = null;
+      }
+      if (!state.hint) return;
+      state.hint = null;
+      document.querySelectorAll('.hint-source, .hint-target').forEach((el) => {
+        el.classList.remove('hint-source', 'hint-target');
+      });
+    }
+
+    function requestHint() {
+      Sound.ensureContext();
+      if (state.busy || state.won) return;
+      // Second press disables active hint immediately
+      if (state.hint) {
+        clearHint();
+        return;
+      }
+      state.selected = null;
+      const rawShelves = state.shelves.map((s) => s.map((c) => c.color));
+      const rawBaskets = state.baskets.map((b) => (b ? b.color : null));
+
+      let move = solvePuzzle(rawShelves, rawBaskets, false, 1400);
+      if (!move || move === true) {
+        move = solvePuzzle(rawShelves, rawBaskets, true, 1600);
+      }
+      if (!move || move === true) {
+        move = findFallbackLegalMove(rawShelves, rawBaskets);
+      }
+
+      if (!move) {
+        Sound.playSfx('blocked');
+        showToast('Нет доступных ходов', 2500);
+        return;
+      }
+
+      Sound.playSfx('tap');
+      state.hint = move;
+      render();
+      state.hintTimer = setTimeout(() => {
+        clearHint();
+      }, 3000);
+    }
+
+    function findFallbackLegalMove(sh, bk) {
+      for (let i = 0; i < sh.length; i++) {
+        const mids = movableIndices(sh[i]);
+        for (const slot of mids) {
+          const c = sh[i][slot];
+          for (let j = 0; j < sh.length; j++) {
+            if (i === j) continue;
+            if (canDropOnShelf(sh[j], c)) return { st: 's', si: i, ss: slot, dt: 's', di: j };
+          }
+          const eb = bk.findIndex((b) => b === null);
+          if (eb !== -1) return { st: 's', si: i, ss: slot, dt: 'b', di: eb };
+        }
+      }
+      for (let bi = 0; bi < bk.length; bi++) {
+        if (bk[bi] === null) continue;
+        for (let j = 0; j < sh.length; j++) {
+          if (canDropOnShelf(sh[j], bk[bi])) return { st: 'b', si: bi, ss: 0, dt: 's', di: j };
+        }
+      }
+      return null;
+    }
+
+    /* ===== Level Lifecycle ===== */
+    function toCatObj(color) {
+      return { uid: catUidCounter++, color };
+    }
+
+    function startLevel(lvl) {
+      clearHint();
+      state.level = lvl;
+      Storage.set('meow_sort_level_v2', lvl);
+      const gen = generateSolvableLevel(lvl);
+      state.initialShelves = gen.shelves.map((s) => s.slice());
+      state.shelves = gen.shelves.map((s) => s.map(toCatObj));
+      state.baskets = [null, null];
+      state.totalFamilies = gen.totalFamilies;
+      state.completedFamilies = 0;
+      state.extraShelvesBought = 0;
+      state.moves = 0;
+      state.history = [];
+      state.selected = null;
+      state.busy = false;
+      state.won = false;
+      elWinModal.classList.remove('open');
+      elWinModal.setAttribute('aria-hidden', 'true');
+      render();
+    }
+
+    function restartLevel() {
+      Sound.ensureContext();
+      if (state.busy) return;
+      clearHint();
+      Sound.playSfx('tap');
+      state.shelves = state.initialShelves.map((s) => s.map(toCatObj));
+      // Keep purchased extra shelves on restart!
+      for (let i = 0; i < state.extraShelvesBought; i++) {
+        state.shelves.push([]);
+      }
+      state.baskets = [null, null];
+      state.completedFamilies = 0;
+      state.moves = 0;
+      state.history = [];
+      state.selected = null;
+      state.won = false;
+      render();
+    }
+
+    function pushHistory() {
+      state.history.push({
+        shelves: state.shelves.map((s) => s.map((c) => ({ ...c }))),
+        baskets: state.baskets.map((b) => (b ? { ...b } : null)),
+        completedFamilies: state.completedFamilies,
+        moves: state.moves
+      });
+      if (state.history.length > 60) state.history.shift();
+    }
+
+    function undoMove() {
+      Sound.ensureContext();
+      if (state.busy || state.won || state.history.length === 0) return;
+      clearHint();
+      Sound.playSfx('tap');
+      const prev = state.history.pop();
+      // Preserve any extra shelves bought after that snapshot
+      while (prev.shelves.length < state.shelves.length) {
+        prev.shelves.push([]);
+      }
+      state.shelves = prev.shelves;
+      state.baskets = prev.baskets;
+      state.completedFamilies = prev.completedFamilies;
+      state.moves = prev.moves;
+      state.selected = null;
+      render();
+    }
+
+    function buyExtraShelf() {
+      Sound.ensureContext();
+      if (state.busy || state.won) return;
+      clearHint();
+      if (state.extraShelvesBought >= 2) {
+        showToast('Максимум 2 доп. полки на уровень');
+        return;
+      }
+      const price = SHELF_PRICES[state.extraShelvesBought];
+      if (state.fish < price) {
+        Sound.playSfx('blocked');
+        elFishPill.classList.remove('shake');
+        void elFishPill.offsetWidth;
+        elFishPill.classList.add('shake');
+        showToast(`Нужно ${price} рыбок (у вас ${state.fish} 🐟)`);
+        return;
+      }
+      state.fish -= price;
+      Storage.set('meow_sort_fish_v2', state.fish);
+      state.extraShelvesBought++;
+      state.shelves.push([]);
+      state.selected = null;
+      Sound.playSfx('fish');
+      render();
+      showToast('Новая полка добавлена! 🪵');
+    }
+
+    /* ===== Execute Move + Animations ===== */
+    function isMoveValid(src, dst) {
+      if (src.type === dst.type && src.index === dst.index) return false;
+      let catObj = null;
+      if (src.type === 's') {
+        const s = state.shelves[src.index];
+        if (!s || !isSlotMovable(s, src.slot)) return false;
+        catObj = s[src.slot];
+      } else {
+        catObj = state.baskets[src.index];
+      }
+      if (!catObj) return false;
+
+      if (dst.type === 'b') {
+        return state.baskets[dst.index] === null;
+      } else {
+        const targetColors = state.shelves[dst.index].map((c) => c.color);
+        return canDropOnShelf(targetColors, catObj.color);
+      }
+    }
+
+    function getSourceCatElement(src) {
+      if (src.type === 's') {
+        return elBoard.querySelector(`.shelf[data-shelf="${src.index}"] .slot[data-slot="${src.slot}"] .cat-wrap`);
+      }
+      const slotEl = src.index === 0 ? elBasketSlot0 : elBasketSlot1;
+      return slotEl.querySelector('.cat-wrap');
+    }
+
+    function getTargetRect(dst) {
+      if (dst.type === 'b') {
+        const slotEl = dst.index === 0 ? elBasketSlot0 : elBasketSlot1;
+        return slotEl.getBoundingClientRect();
+      }
+      const shelfEl = elBoard.querySelector(`.shelf[data-shelf="${dst.index}"] .shelf-slots`);
+      if (!shelfEl) return { left: window.innerWidth / 2, top: window.innerHeight / 2, width: 60, height: 60 };
+      const r = shelfEl.getBoundingClientRect();
+      return { left: r.left + r.width / 2 - 28, top: r.top, width: 56, height: r.height };
+    }
+
+    function performMove(src, dst, fromRectOverride) {
+      clearHint();
+      if (!isMoveValid(src, dst)) return false;
+
+      const srcEl = getSourceCatElement(src);
+      const startRect = fromRectOverride || (srcEl ? srcEl.getBoundingClientRect() : null);
+
+      pushHistory();
+      let catObj;
+      if (src.type === 's') {
+        catObj = state.shelves[src.index].splice(src.slot, 1)[0];
+      } else {
+        catObj = state.baskets[src.index];
+        state.baskets[src.index] = null;
+      }
+
+      if (dst.type === 'b') {
+        state.baskets[dst.index] = catObj;
+      } else {
+        const pos = Math.floor(state.shelves[dst.index].length / 2);
+        state.shelves[dst.index].splice(pos, 0, catObj);
+      }
+
+      state.moves++;
+      state.selected = null;
+
+      const endRect = getTargetRect(dst);
+
+      if (startRect) {
+        state.busy = true;
+        render(catObj.uid); // Hide destination kitten during jump
+        animateArcJump(catObj.color, catObj.uid, startRect, endRect, 240, 48, () => {
+          state.busy = false;
+          Sound.playSfx('drop');
+          Sound.playMeow(catObj.color, 'purr');
+          render();
+          if (dst.type === 's') {
+            checkCompletedShelf(dst.index);
+          }
         });
+      } else {
+        Sound.playSfx('drop');
+        Sound.playMeow(catObj.color, 'purr');
+        render();
+        if (dst.type === 's') checkCompletedShelf(dst.index);
       }
+      return true;
+    }
 
-      /* =========================================================
-         6. АНИМАЦИИ ПЕРЕПРЫГИВАНИЯ И ПЕРЕЛЁТА В ДОМИК
-         ========================================================= */
-      function getCenterRect(el) {
-        const r = el.getBoundingClientRect();
-        return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
+    function animateArcJump(colorId, uid, fromRect, toRect, duration, arcHeight, onDone) {
+      const el = document.createElement('div');
+      el.className = 'flying-cat';
+      const w = Math.max(46, Math.min(64, fromRect.width || 56));
+      const h = Math.max(50, Math.min(68, fromRect.height || 60));
+      el.style.width = w + 'px';
+      el.style.height = h + 'px';
+      el.innerHTML = buildCatSVG(colorId, uid);
+      elFxLayer.appendChild(el);
+
+      const x0 = fromRect.left;
+      const y0 = fromRect.top;
+      const x1 = toRect.left + (toRect.width - w) / 2;
+      const y1 = toRect.top + (toRect.height - h);
+      const t0 = performance.now();
+
+      function step(now) {
+        const t = Math.min(1, (now - t0) / duration);
+        const ease = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+        const x = x0 + (x1 - x0) * ease;
+        const y = y0 + (y1 - y0) * ease - Math.sin(t * Math.PI) * arcHeight;
+        const sc = 1 + Math.sin(t * Math.PI) * 0.12;
+        el.style.transform = `translate3d(${x}px, ${y}px, 0) scale(${sc})`;
+        if (t < 1) {
+          requestAnimationFrame(step);
+        } else {
+          el.remove();
+          if (onDone) onDone();
+        }
       }
+      requestAnimationFrame(step);
+    }
 
-      function spawnParticle(x, y, symbol, dx, dy, duration) {
+    function spawnParticles(x, y, symbols, count) {
+      for (let i = 0; i < count; i++) {
         const p = document.createElement('div');
         p.className = 'particle';
-        p.textContent = symbol;
-        p.style.left = x + 'px';
-        p.style.top = y + 'px';
-        flyingLayer.appendChild(p);
-
-        const start = performance.now();
-        function step(now) {
-          const t = Math.min(1, (now - start) / duration);
-          const ease = 1 - Math.pow(1 - t, 2);
-          p.style.transform = 'translate(' + (dx * ease) + 'px, ' + (dy * ease) + 'px) scale(' + (1 - t * 0.4) + ')';
-          p.style.opacity = String(1 - t);
-          if (t < 1) {
-            requestAnimationFrame(step);
-          } else {
-            p.remove();
-          }
-        }
-        requestAnimationFrame(step);
+        p.textContent = symbols[i % symbols.length];
+        p.style.left = (x + (Math.random() * 26 - 13)) + 'px';
+        p.style.top = (y + (Math.random() * 14 - 7)) + 'px';
+        p.style.setProperty('--dx', (Math.random() * 54 - 27).toFixed(0) + 'px');
+        elFxLayer.appendChild(p);
+        setTimeout(() => p.remove(), 980);
       }
+    }
 
-      function animateParabolicFlight(catType, fromPt, toPt, arcHeight, duration, withTrail) {
-        return new Promise(function (resolve) {
-          const el = document.createElement('div');
-          el.className = 'flying-kitten';
-          el.innerHTML = buildCatSVG(catType);
-          flyingLayer.appendChild(el);
+    /* ===== Shelf Completion -> Fly into Cozy Cat House ===== */
+    function checkCompletedShelf(shelfIdx) {
+      const shelf = state.shelves[shelfIdx];
+      if (!shelf || shelf.length !== 4) return;
+      const color = shelf[0].color;
+      if (!shelf.every((c) => c.color === color)) return;
 
-          const start = performance.now();
-          let lastTrail = 0;
-
-          function frame(now) {
-            const t = Math.min(1, (now - start) / duration);
-            const ease = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
-            const x = fromPt.x + (toPt.x - fromPt.x) * ease;
-            const linearY = fromPt.y + (toPt.y - fromPt.y) * ease;
-            const arc = -4 * arcHeight * t * (1 - t);
-            const y = linearY + arc;
-            const scale = withTrail ? (1 + 0.15 * Math.sin(t * Math.PI) - t * 0.45) : (1 + 0.12 * Math.sin(t * Math.PI));
-            const rot = (toPt.x - fromPt.x) * 0.04 * Math.sin(t * Math.PI);
-
-            el.style.left = x + 'px';
-            el.style.top = y + 'px';
-            el.style.transform = 'scale(' + scale + ') rotate(' + rot + 'deg)';
-            if (withTrail && t > 0.8) {
-              el.style.opacity = String((1 - t) / 0.2);
-            }
-
-            if (withTrail && now - lastTrail > 55 && t < 0.88) {
-              lastTrail = now;
-              const sym = Math.random() > 0.5 ? '💖' : '✨';
-              spawnParticle(x, y, sym, (Math.random() - 0.5) * 28, -18 - Math.random() * 18, 500);
-            }
-
-            if (t < 1) {
-              requestAnimationFrame(frame);
-            } else {
-              el.remove();
-              resolve();
-            }
-          }
-          requestAnimationFrame(frame);
-        });
-      }
-
-      function pulseHouse() {
-        catHouseEl.classList.remove('bounce', 'glowing');
-        void catHouseEl.offsetWidth;
-        catHouseEl.classList.add('bounce', 'glowing');
-
-        const chim = getCenterRect(houseChimneyAnchor);
-        spawnParticle(chim.x, chim.y, '💖', (Math.random() - 0.5) * 24, -42, 750);
-        spawnParticle(chim.x + 4, chim.y - 4, '✨', (Math.random() - 0.5) * 32, -52, 820);
-
-        setTimeout(function () {
-          catHouseEl.classList.remove('glowing');
-        }, 420);
-      }
-
-      async function collectCompletedShelf(shelfIdx) {
-        const shelfEl = boardEl.querySelector('.shelf-slot[data-shelf="' + shelfIdx + '"]');
-        const catType = state.shelves[shelfIdx][0];
-        if (!shelfEl || !catType) return;
-
-        state.isAnimating = true;
-        Sound.collect();
+      state.busy = true;
+      const shelfEl = elBoard.querySelector(`.shelf[data-shelf="${shelfIdx}"]`);
+      if (shelfEl) {
         shelfEl.classList.add('completed-glow');
+        shelfEl.querySelectorAll('.cat-wrap').forEach((w) => w.classList.add('celebrate'));
+      }
 
-        const kittens = shelfEl.querySelectorAll('.kitten');
-        kittens.forEach(function (k) { k.classList.add('happy'); });
+      Sound.playSfx('chime');
+      Sound.playMeow(color, 'short');
+      setTimeout(() => Sound.playMeow(color, 'short'), 160);
 
-        // Небольшая пауза, чтобы полюбоваться довольными мордочками
-        await new Promise(function (r) { setTimeout(r, 420); });
+      const catsCopy = shelf.slice();
+      const catRects = [];
+      if (shelfEl) {
+        shelfEl.querySelectorAll('.cat-wrap').forEach((w) => catRects.push(w.getBoundingClientRect()));
+      }
 
-        const doorPt = getCenterRect(houseDoorAnchor);
-        const cells = shelfEl.querySelectorAll('.cat-cell');
+      const houseRect = elHouse.getBoundingClientRect();
+      const doorTarget = {
+        left: houseRect.left + houseRect.width * 0.36,
+        top: houseRect.top + houseRect.height * 0.56,
+        width: 34,
+        height: 36
+      };
 
-        // Поочерёдный перелёт 4 котят в арочную дверцу домика
-        const flights = [];
-        for (let i = 0; i < SHELF_CAP; i++) {
-          const cell = cells[i];
-          const kittenEl = cell ? cell.querySelector('.kitten') : null;
-          const startPt = cell ? getCenterRect(cell) : getCenterRect(shelfEl);
-
-          const flightPromise = new Promise(function (resolve) {
-            setTimeout(async function () {
-              if (kittenEl) kittenEl.classList.add('hidden-flying');
-              Sound.jump();
-              await animateParabolicFlight(catType, startPt, doorPt, 95 + i * 10, 480, true);
-              pulseHouse();
-              resolve();
-            }, i * 110);
-          });
-          flights.push(flightPromise);
-        }
-
-        await Promise.all(flights);
-
-        // Очищаем полку и обновляем счётчик
+      setTimeout(() => {
         state.shelves[shelfIdx] = [];
-        state.collectedCount += 1;
-        state.isAnimating = false;
-        renderAll();
+        render();
 
-        // Проверка победы
-        if (state.collectedCount >= state.totalFamilies) {
-          Sound.win();
-          setTimeout(function () {
-            winTitle.textContent = 'Уровень ' + state.level + ' пройден!';
-            winSub.textContent = 'Все ' + state.totalFamilies + ' семейства котят уютно устроились в домике!';
-            winModal.classList.add('open');
-          }, 220);
-        }
-      }
+        let arrived = 0;
+        catsCopy.forEach((catObj, i) => {
+          setTimeout(() => {
+            const sr = catRects[i] || { left: window.innerWidth / 2, top: window.innerHeight / 2, width: 54, height: 58 };
+            animateHouseFlight(catObj.color, catObj.uid, sr, doorTarget, () => {
+              arrived++;
+              // House bounce + warm window glow + chimney hearts
+              elHouse.classList.remove('bounce');
+              void elHouse.offsetWidth;
+              elHouse.classList.add('bounce', 'glow');
+              const hr = elHouse.getBoundingClientRect();
+              spawnParticles(hr.left + hr.width * 0.72, hr.top + 14, ['💖', '✨', '💛'], 3);
 
-      /* =========================================================
-         7. ВЫПОЛНЕНИЕ ХОДА И ОБРАБОТКА НАЖАТИЙ
-         ========================================================= */
-      function getSlotAnchor(loc, catIndex) {
-        if (loc.kind === 'basket') {
-          const slot = document.getElementById('basketSlot-' + loc.index);
-          return slot ? getCenterRect(slot) : { x: window.innerWidth / 2, y: 120 };
-        }
-        const shelfEl = boardEl.querySelector('.shelf-slot[data-shelf="' + loc.index + '"]');
-        if (!shelfEl) return { x: window.innerWidth / 2, y: window.innerHeight / 2 };
-        const cell = shelfEl.querySelector('.cat-cell[data-cell="' + catIndex + '"]');
-        return cell ? getCenterRect(cell) : getCenterRect(shelfEl);
-      }
+              if (arrived === 4) {
+                setTimeout(() => elHouse.classList.remove('glow'), 420);
+                state.completedFamilies++;
+                updateHouseCounter();
+                state.busy = false;
+                if (state.completedFamilies >= state.totalFamilies) {
+                  handleLevelWin();
+                }
+              }
+            });
+          }, i * 130);
+        });
+      }, 480);
+    }
 
-      async function performMove(from, to) {
-        if (state.isAnimating) return;
-        state.isAnimating = true;
-        clearHint();
+    function animateHouseFlight(colorId, uid, fromRect, toRect, onDone) {
+      const el = document.createElement('div');
+      el.className = 'flying-cat';
+      const w = Math.max(46, Math.min(60, fromRect.width || 54));
+      const h = Math.max(50, Math.min(64, fromRect.height || 58));
+      el.style.width = w + 'px';
+      el.style.height = h + 'px';
+      el.innerHTML = buildCatSVG(colorId, uid);
+      elFxLayer.appendChild(el);
 
-        pushHistory();
+      const x0 = fromRect.left;
+      const y0 = fromRect.top;
+      const x1 = toRect.left;
+      const y1 = toRect.top;
+      const dur = 540;
+      const t0 = performance.now();
+      let lastSparkle = 0;
 
-        let movingCats = [];
-        let fromPositions = [];
-        let toPositions = [];
+      function step(now) {
+        const t = Math.min(1, (now - t0) / dur);
+        const ease = 1 - Math.pow(1 - t, 2.2);
+        const x = x0 + (x1 - x0) * ease;
+        const arc = Math.sin(t * Math.PI) * Math.max(70, Math.abs(y0 - y1) * 0.35);
+        const y = y0 + (y1 - y0) * ease - arc;
+        const sc = 1 - t * 0.58;
+        const rot = Math.sin(t * Math.PI * 2) * 10;
+        el.style.transform = `translate3d(${x}px, ${y}px, 0) scale(${sc}) rotate(${rot}deg)`;
+        el.style.opacity = t > 0.85 ? String((1 - t) / 0.15) : '1';
 
-        if (from.kind === 'shelf' && to.kind === 'shelf') {
-          const src = state.shelves[from.index];
-          const dst = state.shelves[to.index];
-          const groupCount = getRightGroupCount(src);
-          const free = SHELF_CAP - dst.length;
-          const count = Math.min(groupCount, free);
-          const startIdx = src.length - count;
-          const dstStart = dst.length;
-
-          for (let i = 0; i < count; i++) {
-            fromPositions.push(getSlotAnchor(from, startIdx + i));
-            toPositions.push(getSlotAnchor(to, dstStart + i));
-          }
-          movingCats = src.splice(startIdx, count);
-          movingCats.forEach(function (c) { dst.push(c); });
-        } else if (from.kind === 'shelf' && to.kind === 'basket') {
-          const src = state.shelves[from.index];
-          const idx = src.length - 1;
-          fromPositions.push(getSlotAnchor(from, idx));
-          toPositions.push(getSlotAnchor(to, 0));
-          const cat = src.pop();
-          movingCats.push(cat);
-          state.baskets[to.index] = cat;
-        } else if (from.kind === 'basket' && to.kind === 'shelf') {
-          const dst = state.shelves[to.index];
-          fromPositions.push(getSlotAnchor(from, 0));
-          toPositions.push(getSlotAnchor(to, dst.length));
-          const cat = state.baskets[from.index];
-          state.baskets[from.index] = null;
-          movingCats.push(cat);
-          dst.push(cat);
-        } else if (from.kind === 'basket' && to.kind === 'basket') {
-          fromPositions.push(getSlotAnchor(from, 0));
-          toPositions.push(getSlotAnchor(to, 0));
-          const cat = state.baskets[from.index];
-          state.baskets[from.index] = null;
-          movingCats.push(cat);
-          state.baskets[to.index] = cat;
+        if (now - lastSparkle > 95 && t < 0.85) {
+          lastSparkle = now;
+          spawnParticles(x + w * 0.5, y + h * 0.5, ['✨', '💗'], 1);
         }
 
-        state.moves += 1;
-        state.selected = null;
-        renderAll();
-
-        // Скрываем прибывших котят на время перелёта
-        const hiddenNodes = [];
-        if (to.kind === 'basket') {
-          const slot = document.getElementById('basketSlot-' + to.index);
-          const k = slot ? slot.querySelector('.kitten') : null;
-          if (k) { k.classList.add('hidden-flying'); hiddenNodes.push(k); }
+        if (t < 1) {
+          requestAnimationFrame(step);
         } else {
-          const shelfEl = boardEl.querySelector('.shelf-slot[data-shelf="' + to.index + '"]');
-          const dstLen = state.shelves[to.index].length;
-          for (let i = dstLen - movingCats.length; i < dstLen; i++) {
-            const cell = shelfEl ? shelfEl.querySelector('.cat-cell[data-cell="' + i + '"]') : null;
-            const k = cell ? cell.querySelector('.kitten') : null;
-            if (k) { k.classList.add('hidden-flying'); hiddenNodes.push(k); }
-          }
+          el.remove();
+          if (onDone) onDone();
+        }
+      }
+      requestAnimationFrame(step);
+    }
+
+    function handleLevelWin() {
+      state.won = true;
+      clearHint();
+      Sound.playSfx('win');
+
+      const baseReward = 10;
+      const cleanBonus = state.extraShelvesBought === 0 ? 5 : 0;
+      const totalReward = baseReward + cleanBonus;
+      const startFish = state.fish;
+      state.fish += totalReward;
+      Storage.set('meow_sort_fish_v2', state.fish);
+
+      // Animate HUD fish increment
+      let shown = startFish;
+      const stepTimer = setInterval(() => {
+        shown++;
+        elFishCount.textContent = shown;
+        elFishPill.classList.remove('bump');
+        void elFishPill.offsetWidth;
+        elFishPill.classList.add('bump');
+        if (shown >= state.fish) clearInterval(stepTimer);
+      }, 65);
+
+      elWinTitle.textContent = `Уровень ${state.level} пройден!`;
+      elWinSub.textContent = `Все семейства котят в домике за ${state.moves} ходов`;
+      elRewardBox.innerHTML = `
+        <div class="reward-row"><span>Победа на уровне</span><span>+${baseReward} 🐟</span></div>
+        ${cleanBonus > 0 ? `<div class="reward-row"><span>Чистая победа (без доп. полок)</span><span>+${cleanBonus} 🐟</span></div>` : `<div class="reward-row" style="opacity:0.65"><span>Бонус без доп. полок</span><span>+0 🐟</span></div>`}
+        <div class="reward-row total"><span>Итого получено</span><span>+${totalReward} 🐟</span></div>
+      `;
+
+      // Celebratory confetti
+      for (let i = 0; i < 16; i++) {
+        setTimeout(() => {
+          spawnParticles(
+            window.innerWidth * (0.15 + Math.random() * 0.7),
+            window.innerHeight * (0.25 + Math.random() * 0.3),
+            ['💖', '⭐', '🐾', '🐟', '✨'],
+            2
+          );
+        }, i * 55);
+      }
+
+      setTimeout(() => {
+        elWinModal.classList.add('open');
+        elWinModal.setAttribute('aria-hidden', 'false');
+      }, 360);
+    }
+
+    /* ===== Render ===== */
+    function updateHouseCounter() {
+      elHouseCounter.textContent = `🏠 ${state.completedFamilies} / ${state.totalFamilies}`;
+    }
+
+    function render(hiddenUid) {
+      elLevelPill.textContent = `Уровень ${state.level}`;
+      elMovesPill.textContent = `Ходы: ${state.moves}`;
+      elFishCount.textContent = state.fish;
+      updateHouseCounter();
+
+      elUndoBtn.disabled = state.history.length === 0;
+      if (state.extraShelvesBought >= 2) {
+        elShelfPriceTag.textContent = 'Макс.';
+        elShelfPriceTag.classList.add('maxed');
+        elAddShelfBtn.disabled = true;
+      } else {
+        elShelfPriceTag.textContent = SHELF_PRICES[state.extraShelvesBought] + ' 🐟';
+        elShelfPriceTag.classList.remove('maxed');
+        elAddShelfBtn.disabled = false;
+      }
+
+      // Render Baskets (no text labels!)
+      [elBasket0, elBasket1].forEach((bEl, bi) => {
+        const slotEl = bi === 0 ? elBasketSlot0 : elBasketSlot1;
+        bEl.classList.remove('hint-source', 'hint-target', 'drag-over');
+        if (state.hint && state.hint.st === 'b' && state.hint.si === bi) bEl.classList.add('hint-source');
+        if (state.hint && state.hint.dt === 'b' && state.hint.di === bi) bEl.classList.add('hint-target');
+
+        slotEl.innerHTML = '';
+        const catObj = state.baskets[bi];
+        if (catObj && catObj.uid !== hiddenUid) {
+          const wrap = createCatElement(catObj, { type: 'b', index: bi, slot: 0 }, true);
+          slotEl.appendChild(wrap);
+        }
+      });
+
+      // Render Shelves
+      elBoard.innerHTML = '';
+      state.shelves.forEach((shelf, si) => {
+        const shelfEl = document.createElement('div');
+        shelfEl.className = 'shelf';
+        shelfEl.dataset.shelf = String(si);
+        if (state.hint && state.hint.dt === 's' && state.hint.di === si) {
+          shelfEl.classList.add('hint-target');
         }
 
-        Sound.jump();
+        const slotsRow = document.createElement('div');
+        slotsRow.className = 'shelf-slots';
 
-        const flights = movingCats.map(function (catType, idx) {
-          return new Promise(function (resolve) {
-            setTimeout(async function () {
-              await animateParabolicFlight(catType, fromPositions[idx], toPositions[idx], 52, 260, false);
-              if (hiddenNodes[idx]) hiddenNodes[idx].classList.remove('hidden-flying');
-              resolve();
-            }, idx * 55);
-          });
+        const mids = movableIndices(shelf);
+        shelf.forEach((catObj, slotIdx) => {
+          const slotEl = document.createElement('div');
+          slotEl.className = 'slot';
+          slotEl.dataset.slot = String(slotIdx);
+
+          if (catObj.uid !== hiddenUid) {
+            const movable = mids.includes(slotIdx);
+            const wrap = createCatElement(catObj, { type: 's', index: si, slot: slotIdx }, movable);
+            slotEl.appendChild(wrap);
+          }
+          slotsRow.appendChild(slotEl);
         });
 
-        await Promise.all(flights);
+        const plank = document.createElement('div');
+        plank.className = 'shelf-plank';
+        const rug = document.createElement('div');
+        rug.className = 'shelf-rug';
+        plank.appendChild(rug);
 
-        state.isAnimating = false;
+        shelfEl.appendChild(slotsRow);
+        shelfEl.appendChild(plank);
 
-        // Проверяем, не собралась ли полка из 4 одинаковых котят
-        if (to.kind === 'shelf' && isShelfComplete(state.shelves[to.index])) {
-          await collectCompletedShelf(to.index);
-        } else {
-          renderAll();
-        }
-      }
+        shelfEl.addEventListener('click', (e) => {
+          if (dragState.justDragged) return;
+          if (e.target.closest('.cat-wrap')) return;
+          onContainerTap('s', si);
+        });
 
-      function handleShelfClick(shelfIdx) {
-        if (state.isAnimating) return;
-        Sound.unlock();
-        clearHint();
-
-        if (!state.selected) {
-          if (state.shelves[shelfIdx].length > 0) {
-            state.selected = { kind: 'shelf', index: shelfIdx };
-            Sound.select();
-            renderAll();
-          }
-          return;
-        }
-
-        if (state.selected.kind === 'shelf' && state.selected.index === shelfIdx) {
-          state.selected = null;
-          renderAll();
-          return;
-        }
-
-        if (canMoveToShelf(state.selected, shelfIdx)) {
-          performMove(state.selected, { kind: 'shelf', index: shelfIdx });
-        } else if (state.shelves[shelfIdx].length > 0) {
-          state.selected = { kind: 'shelf', index: shelfIdx };
-          Sound.select();
-          renderAll();
-        } else {
-          Sound.error();
-          state.selected = null;
-          renderAll();
-        }
-      }
-
-      function handleBasketClick(basketIdx) {
-        if (state.isAnimating) return;
-        Sound.unlock();
-        clearHint();
-
-        if (!state.selected) {
-          if (state.baskets[basketIdx] !== null) {
-            state.selected = { kind: 'basket', index: basketIdx };
-            Sound.select();
-            renderAll();
-          }
-          return;
-        }
-
-        if (state.selected.kind === 'basket' && state.selected.index === basketIdx) {
-          state.selected = null;
-          renderAll();
-          return;
-        }
-
-        if (canMoveToBasket(state.selected, basketIdx)) {
-          performMove(state.selected, { kind: 'basket', index: basketIdx });
-        } else if (state.baskets[basketIdx] !== null) {
-          state.selected = { kind: 'basket', index: basketIdx };
-          Sound.select();
-          renderAll();
-        } else {
-          Sound.error();
-          state.selected = null;
-          renderAll();
-        }
-      }
-
-      /* =========================================================
-         8. ОБРАБОТЧИКИ СОБЫТИЙ
-         ========================================================= */
-      boardEl.addEventListener('click', function (e) {
-        const slot = e.target.closest('.shelf-slot');
-        if (!slot) return;
-        const idx = parseInt(slot.dataset.shelf, 10);
-        if (!isNaN(idx)) handleShelfClick(idx);
+        elBoard.appendChild(shelfEl);
       });
+    }
 
-      for (let b = 0; b < 2; b++) {
-        (function (idx) {
-          const el = document.getElementById('basket-' + idx);
-          if (el) {
-            el.addEventListener('click', function () {
-              handleBasketClick(idx);
-            });
-          }
-        })(b);
+    function createCatElement(catObj, loc, movable) {
+      const wrap = document.createElement('div');
+      wrap.className = 'cat-wrap ' + (movable ? 'is-movable' : 'is-locked');
+      wrap.dataset.uid = String(catObj.uid);
+      wrap.dataset.color = String(catObj.color);
+      wrap.dataset.type = loc.type;
+      wrap.dataset.index = String(loc.index);
+      wrap.dataset.slot = String(loc.slot);
+
+      if (state.selected && state.selected.type === loc.type && state.selected.index === loc.index && state.selected.slot === loc.slot) {
+        wrap.classList.add('is-selected');
+      }
+      if (state.hint && state.hint.st === loc.type && state.hint.si === loc.index && state.hint.ss === loc.slot) {
+        wrap.classList.add('hint-source');
       }
 
-      undoBtn.addEventListener('click', function () {
-        if (state.isAnimating || state.history.length === 0) return;
-        Sound.unlock();
+      wrap.innerHTML = buildCatSVG(catObj.color, catObj.uid);
+      wrap.addEventListener('pointerdown', (e) => onCatPointerDown(e, catObj, loc, movable, wrap));
+      return wrap;
+    }
+
+    /* ===== Unified Pointer Drag-and-Drop + Tap Selection ===== */
+    const dragState = {
+      active: false,
+      dragging: false,
+      justDragged: false,
+      pointerId: null,
+      catObj: null,
+      loc: null,
+      originEl: null,
+      ghostEl: null,
+      startX: 0,
+      startY: 0,
+      isTouch: false,
+      hoveredTarget: null
+    };
+
+    function clearHoverHighlight() {
+      document.querySelectorAll('.shelf.drag-over, .basket.drag-over').forEach((el) => el.classList.remove('drag-over'));
+      dragState.hoveredTarget = null;
+    }
+
+    function hitTestTarget(x, y) {
+      // Check baskets first
+      for (let bi = 0; bi < 2; bi++) {
+        const el = bi === 0 ? elBasket0 : elBasket1;
+        const r = el.getBoundingClientRect();
+        if (x >= r.left - 10 && x <= r.right + 10 && y >= r.top - 14 && y <= r.bottom + 10) {
+          return { type: 'b', index: bi, el };
+        }
+      }
+      // Check shelves
+      const shelves = elBoard.querySelectorAll('.shelf');
+      for (let i = 0; i < shelves.length; i++) {
+        const el = shelves[i];
+        const r = el.getBoundingClientRect();
+        if (x >= r.left - 6 && x <= r.right + 6 && y >= r.top - 12 && y <= r.bottom + 12) {
+          return { type: 's', index: Number(el.dataset.shelf), el };
+        }
+      }
+      return null;
+    }
+
+    function onCatPointerDown(e, catObj, loc, movable, wrapEl) {
+      if (e.button !== undefined && e.button !== 0) return;
+      Sound.ensureContext();
+      if (state.busy || state.won) return;
+      e.stopPropagation();
+
+      // If another kitten is already selected and user taps on a DIFFERENT shelf, treat tap as drop target!
+      if (state.selected && !(state.selected.type === loc.type && state.selected.index === loc.index)) {
+        if (loc.type === 's') {
+          clearHint();
+          if (performMove(state.selected, { type: 's', index: loc.index })) {
+            return;
+          }
+        }
+      }
+
+      if (!movable) {
         clearHint();
-        const prev = state.history.pop();
-        state.shelves = prev.shelves;
-        state.baskets = prev.baskets;
-        state.collectedCount = prev.collectedCount;
-        state.moves = prev.moves;
+        Sound.playSfx('blocked');
+        wrapEl.classList.remove('head-shake');
+        void wrapEl.offsetWidth;
+        wrapEl.classList.add('head-shake');
+        showToast('Котят можно брать только из середины полки!');
+        return;
+      }
+
+      clearHint();
+      dragState.active = true;
+      dragState.dragging = false;
+      dragState.pointerId = e.pointerId;
+      dragState.catObj = catObj;
+      dragState.loc = loc;
+      dragState.originEl = wrapEl;
+      dragState.startX = e.clientX;
+      dragState.startY = e.clientY;
+      dragState.isTouch = e.pointerType === 'touch';
+
+      try { wrapEl.setPointerCapture(e.pointerId); } catch (err) {}
+    }
+
+    window.addEventListener('pointermove', (e) => {
+      if (!dragState.active || e.pointerId !== dragState.pointerId) return;
+      const dx = e.clientX - dragState.startX;
+      const dy = e.clientY - dragState.startY;
+      if (!dragState.dragging && Math.hypot(dx, dy) > 8) {
+        dragState.dragging = true;
         state.selected = null;
-        Sound.select();
-        renderAll();
-      });
+        document.querySelectorAll('.cat-wrap.is-selected').forEach((el) => el.classList.remove('is-selected'));
+        if (dragState.originEl) dragState.originEl.classList.add('is-dragging-origin');
 
-      hintBtn.addEventListener('click', function () {
-        if (state.isAnimating) return;
-        Sound.unlock();
+        Sound.playMeow(dragState.catObj.color, 'short');
 
-        // Повторное нажатие отключает активную подсказку вручную
-        if (state.hint) {
-          clearHint();
-          Sound.select();
-          renderAll();
-          return;
-        }
-
-        const move = findBestMove();
-        if (move) {
-          clearHint();
-          state.selected = null;
-          state.hint = move;
-          Sound.meow();
-          renderAll();
-
-          // Автоматическое отключение подсветки через 3 секунды
-          state.hintTimer = setTimeout(function () {
-            clearHint();
-          }, 3000);
-        } else {
-          clearHint();
-          Sound.error();
-          showToast('Нет доступных ходов', 2500);
-        }
-      });
-
-      addShelfBtn.addEventListener('click', function () {
-        if (state.isAnimating || state.extraShelfUsed) return;
-        Sound.unlock();
-        clearHint();
-        state.shelves.push([]);
-        state.extraShelfUsed = true;
-        Sound.select();
-        showToast('Добавлена дополнительная полка!');
-        renderAll();
-      });
-
-      hintBtn.addEventListener('click', function () {
-        if (state.isAnimating) return;
-        Sound.unlock();
-
-        // Повторное нажатие отключает активную подсказку вручную
-        if (state.hint) {
-          clearHint();
-          Sound.select();
-          renderAll();
-          return;
-        }
-
-        const move = findBestMove();
-        if (move) {
-          clearHint();
-          state.selected = null;
-          state.hint = move;
-          Sound.meow();
-          renderAll();
-
-          // Автоматическое отключение подсветки через 3 секунды
-          state.hintTimer = setTimeout(function () {
-            clearHint();
-          }, 3000);
-        } else {
-          Sound.error();
-          checkDeadlock();
-        }
-      });
-
-      addShelfBtn.addEventListener('click', function () {
-        if (state.isAnimating || state.extraShelfUsed) return;
-        Sound.unlock();
-        clearHint();
-        state.shelves.push([]);
-        state.extraShelfUsed = true;
-        Sound.select();
-        showToast('Добавлена дополнительная полка!');
-        renderAll();
-        checkDeadlock();
-      });
-
-      restartBtn.addEventListener('click', function () {
-        if (state.isAnimating) return;
-        Sound.unlock();
-        clearHint();
-        Sound.select();
-        generateLevel(state.level);
-        showToast('Уровень начат заново');
-      });
-
-      soundBtn.addEventListener('click', function () {
-        Sound.muted = !Sound.muted;
-        soundBtn.textContent = Sound.muted ? '🔇' : '🔊';
-        soundBtn.classList.toggle('muted', Sound.muted);
-        if (!Sound.muted) Sound.select();
-        safeWriteStorage(STORAGE_KEY, { level: state.level, muted: Sound.muted });
-      });
-
-      nextLevelBtn.addEventListener('click', function () {
-        winModal.classList.remove('open');
-        Sound.unlock();
-        clearHint();
-        Sound.select();
-        generateLevel(state.level + 1);
-      });
-
-      /* =========================================================
-         9. ЗАПУСК ИГРЫ
-         ========================================================= */
-      function initGame() {
-        const saved = safeReadStorage(STORAGE_KEY, { level: 1, muted: false });
-        Sound.muted = Boolean(saved && saved.muted);
-        soundBtn.textContent = Sound.muted ? '🔇' : '🔊';
-        soundBtn.classList.toggle('muted', Sound.muted);
-
-        const startLevel = (saved && typeof saved.level === 'number' && saved.level >= 1) ? saved.level : 1;
-        generateLevel(startLevel);
+        const ghost = document.createElement('div');
+        ghost.className = 'drag-ghost';
+        ghost.innerHTML = buildCatSVG(dragState.catObj.color, dragState.catObj.uid);
+        elFxLayer.appendChild(ghost);
+        dragState.ghostEl = ghost;
       }
 
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', initGame);
+      if (dragState.dragging && dragState.ghostEl) {
+        const yOff = dragState.isTouch ? -40 : -16;
+        const gx = e.clientX - 34;
+        const gy = e.clientY - 36 + yOff;
+        dragState.ghostEl.style.transform = `translate3d(${gx}px, ${gy}px, 0) scale(1.1)`;
+
+        const hit = hitTestTarget(e.clientX, e.clientY + (dragState.isTouch ? -24 : 0));
+        clearHoverHighlight();
+        if (hit && !(hit.type === dragState.loc.type && hit.index === dragState.loc.index)) {
+          hit.el.classList.add('drag-over'); // Purely neutral border, never reveals validity!
+          dragState.hoveredTarget = hit;
+        }
+      }
+    }, { passive: true });
+
+    function finishPointer(e) {
+      if (!dragState.active || (e && e.pointerId !== dragState.pointerId)) return;
+      const wasDragging = dragState.dragging;
+      const src = dragState.loc;
+      const catObj = dragState.catObj;
+      const hovered = dragState.hoveredTarget;
+      const ghostRect = dragState.ghostEl ? dragState.ghostEl.getBoundingClientRect() : null;
+
+      if (dragState.ghostEl) {
+        dragState.ghostEl.remove();
+        dragState.ghostEl = null;
+      }
+      if (dragState.originEl) {
+        dragState.originEl.classList.remove('is-dragging-origin');
+      }
+      clearHoverHighlight();
+
+      dragState.active = false;
+      dragState.dragging = false;
+      dragState.pointerId = null;
+
+      if (wasDragging) {
+        dragState.justDragged = true;
+        setTimeout(() => { dragState.justDragged = false; }, 60);
+
+        if (hovered && isMoveValid(src, { type: hovered.type, index: hovered.index })) {
+          performMove(src, { type: hovered.type, index: hovered.index }, ghostRect);
+        } else if (ghostRect && dragState.originEl) {
+          // Soft spring back to origin
+          Sound.playSfx('blocked');
+          const origRect = dragState.originEl.getBoundingClientRect();
+          dragState.originEl.style.visibility = 'hidden';
+          animateArcJump(catObj.color, catObj.uid, ghostRect, origRect, 180, 18, () => {
+            if (dragState.originEl) dragState.originEl.style.visibility = '';
+          });
+        }
       } else {
-        initGame();
+        // Treat as Tap selection!
+        if (state.selected && state.selected.type === src.type && state.selected.index === src.index && state.selected.slot === src.slot) {
+          state.selected = null;
+          Sound.playSfx('tap');
+          render();
+        } else {
+          state.selected = src;
+          Sound.playMeow(catObj.color, 'short');
+          render();
+        }
       }
+    }
 
-      /* =========================================================
-         10. БЕЗОПАСНАЯ ОТЛОЖЕННАЯ ГЕНЕРАЦИЯ PWA-ИКОНОК И MANIFEST
-         ========================================================= */
-      setTimeout(function initPwaAssets() {
-        try {
-          function renderKittenPng(size) {
-            const canvas = document.createElement('canvas');
-            canvas.width = size;
-            canvas.height = size;
-            const ctx = canvas.getContext('2d');
-            if (!ctx) return '';
+    window.addEventListener('pointerup', finishPointer);
+    window.addEventListener('pointercancel', finishPointer);
 
-            const s = size / 512;
-            ctx.scale(s, s);
+    function onContainerTap(type, index) {
+      Sound.ensureContext();
+      if (state.busy || state.won) return;
+      clearHint();
+      if (!state.selected) return;
+      if (state.selected.type === type && state.selected.index === index) {
+        state.selected = null;
+        render();
+        return;
+      }
+      if (!performMove(state.selected, { type, index })) {
+        Sound.playSfx('blocked');
+        state.selected = null;
+        render();
+      }
+    }
 
-            const bgGrad = ctx.createLinearGradient(0, 0, 512, 512);
-            bgGrad.addColorStop(0, '#fff5e6');
-            bgGrad.addColorStop(1, '#ffcba4');
-            ctx.fillStyle = bgGrad;
-            ctx.fillRect(0, 0, 512, 512);
+    elBasket0.addEventListener('click', (e) => {
+      if (dragState.justDragged) return;
+      if (e.target.closest('.cat-wrap')) return;
+      onContainerTap('b', 0);
+    });
+    elBasket1.addEventListener('click', (e) => {
+      if (dragState.justDragged) return;
+      if (e.target.closest('.cat-wrap')) return;
+      onContainerTap('b', 1);
+    });
 
-            ctx.lineJoin = 'round';
-            ctx.lineCap = 'round';
-            ctx.lineWidth = 14;
-            ctx.strokeStyle = '#6b4226';
-            ctx.fillStyle = '#f5a65b';
+    /* ===== Idle Kitten Animations (Stretch, Yawn, Lick Paw) ===== */
+    let birdActive = false;
 
-            // Ушки
-            ctx.beginPath();
-            ctx.moveTo(116, 232); ctx.quadraticCurveTo(96, 118, 126, 98); ctx.quadraticCurveTo(160, 88, 224, 168); ctx.closePath();
-            ctx.fill(); ctx.stroke();
-
-            ctx.beginPath();
-            ctx.moveTo(396, 232); ctx.quadraticCurveTo(416, 118, 386, 98); ctx.quadraticCurveTo(352, 88, 288, 168); ctx.closePath();
-            ctx.fill(); ctx.stroke();
-
-            // Голова
-            ctx.fillStyle = '#f9b775';
-            ctx.beginPath();
-            ctx.ellipse(256, 286, 160, 134, 0, 0, Math.PI * 2);
-            ctx.fill(); ctx.stroke();
-
-            // Глазки
-            ctx.fillStyle = '#3b241c';
-            ctx.beginPath(); ctx.arc(192, 274, 22, 0, Math.PI * 2); ctx.fill();
-            ctx.beginPath(); ctx.arc(320, 274, 22, 0, Math.PI * 2); ctx.fill();
-
-            ctx.fillStyle = '#ffffff';
-            ctx.beginPath(); ctx.arc(185, 266, 8, 0, Math.PI * 2); ctx.fill();
-            ctx.beginPath(); ctx.arc(313, 266, 8, 0, Math.PI * 2); ctx.fill();
-
-            // Носик и улыбка
-            ctx.fillStyle = '#ff758f';
-            ctx.beginPath(); ctx.moveTo(242, 304); ctx.lineTo(270, 304); ctx.quadraticCurveTo(256, 322, 242, 304); ctx.fill();
-
-            ctx.strokeStyle = '#6b4226';
-            ctx.lineWidth = 10;
-            ctx.beginPath();
-            ctx.moveTo(224, 332); ctx.quadraticCurveTo(240, 352, 256, 328); ctx.quadraticCurveTo(272, 352, 288, 332);
-            ctx.stroke();
-
-            return canvas.toDataURL('image/png');
-          }
-
-          const icon180 = renderKittenPng(180);
-          const icon192 = renderKittenPng(192);
-          const icon512 = renderKittenPng(512);
-
-          try {
-            const appleLink = document.getElementById('appleTouchIcon');
-            if (appleLink && icon180) appleLink.href = icon180;
-          } catch (e) {}
-
-          try {
-            const manifestLink = document.getElementById('pwaManifest');
-            if (manifestLink && icon192 && icon512) {
-              const manifest = {
-                name: 'Мяу-Сортировка',
-                short_name: 'Мяу-Сорт',
-                start_url: './',
-                display: 'standalone',
-                orientation: 'portrait',
-                background_color: '#fff6eb',
-                theme_color: '#fff6eb',
-                icons: [
-                  { src: icon192, sizes: '192x192', type: 'image/png', purpose: 'any maskable' },
-                  { src: icon512, sizes: '512x512', type: 'image/png', purpose: 'any maskable' }
-                ]
-              };
-              try {
-                const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
-                manifestLink.href = URL.createObjectURL(blob);
-              } catch (blobErr) {
-                manifestLink.href = 'data:application/manifest+json;charset=utf-8,' + encodeURIComponent(JSON.stringify(manifest));
-              }
+    function scheduleIdleAnimation() {
+      const delay = 2100 + Math.random() * 1900;
+      setTimeout(() => {
+        if (!document.hidden && !state.busy && !state.won && !birdActive && !dragState.dragging) {
+          const candidates = Array.from(document.querySelectorAll('.cat-wrap:not(.is-selected):not(.celebrate):not(.anim-stretch):not(.anim-yawn):not(.anim-lick)'));
+          if (candidates.length > 0) {
+            const pick = candidates[Math.floor(Math.random() * candidates.length)];
+            const anims = ['anim-stretch', 'anim-yawn', 'anim-lick'];
+            const cls = anims[Math.floor(Math.random() * anims.length)];
+            pick.classList.add(cls);
+            if (cls === 'anim-yawn') {
+              Sound.playMeow(Number(pick.dataset.color || 0), 'yawn');
             }
-          } catch (e) {}
-        } catch (e) {}
-      }, 150);
-    })();
+            setTimeout(() => pick.classList.remove(cls), 2050);
+          }
+        }
+        scheduleIdleAnimation();
+      }, delay);
+    }
+
+    function triggerRandomAmbientMeow() {
+      const cats = Array.from(document.querySelectorAll('.cat-wrap'));
+      if (cats.length === 0) return;
+      const el = cats[Math.floor(Math.random() * cats.length)];
+      const colorId = Number(el.dataset.color || 0);
+      Sound.playMeow(colorId, 'ambient');
+      if (Sound.unlocked && !Sound.prefs.muted && Sound.prefs.channels.meows.on && Sound.prefs.channels.meows.vol > 0) {
+        const r = el.getBoundingClientRect();
+        const note = document.createElement('div');
+        note.className = 'music-note';
+        note.textContent = Math.random() > 0.5 ? '♪' : '♫';
+        note.style.left = (r.left + r.width * 0.65) + 'px';
+        note.style.top = (r.top + 4) + 'px';
+        elFxLayer.appendChild(note);
+        setTimeout(() => note.remove(), 1350);
+      }
+    }
+
+    /* ===== Flying Pastel Birds & Real-Time Kitten Gaze Tracking ===== */
+    const BIRDS = [
+      { body: '#89d4ff', wing: '#5ab4eb', belly: '#e3f6ff', beak: '#ffb347' },
+      { body: '#ffe169', wing: '#f5c236', belly: '#fff8d4', beak: '#ff8a47' },
+      { body: '#ffadad', wing: '#f28282', belly: '#ffe8e8', beak: '#ffb347' },
+      { body: '#9bf0cf', wing: '#65cfa7', belly: '#e4fff3', beak: '#ff9c54' }
+    ];
+
+    function buildBirdSVG(b) {
+      return `
+      <svg viewBox="0 0 60 40" width="52" height="36" aria-hidden="true">
+        <path d="M8 22 L1 16 L4 24 L1 28 L10 25 Z" fill="${b.wing}" stroke="#5a3825" stroke-width="1.8" stroke-linejoin="round"/>
+        <ellipse cx="28" cy="22" rx="17" ry="11" fill="${b.body}" stroke="#5a3825" stroke-width="2"/>
+        <ellipse cx="30" cy="25" rx="10" ry="6" fill="${b.belly}"/>
+        <circle cx="42" cy="17" r="8" fill="${b.body}" stroke="#5a3825" stroke-width="2"/>
+        <circle cx="45" cy="15.5" r="2" fill="#3a2418"/>
+        <circle cx="45.6" cy="14.9" r="0.7" fill="#fff"/>
+        <polygon points="49,17 57,19.5 49,21.5" fill="${b.beak}" stroke="#5a3825" stroke-width="1.5" stroke-linejoin="round"/>
+        <path class="bird-wing" d="M18 19 Q26 4 36 16 Q29 24 18 19 Z" fill="${b.wing}" stroke="#5a3825" stroke-width="1.8" stroke-linejoin="round"/>
+      </svg>`;
+    }
+
+    function launchBird() {
+      if (document.hidden || state.won) {
+        scheduleNextBird();
+        return;
+      }
+      birdActive = true;
+      const b = BIRDS[Math.floor(Math.random() * BIRDS.length)];
+      const leftToRight = Math.random() > 0.5;
+      const el = document.createElement('div');
+      el.className = 'flying-bird';
+      el.innerHTML = buildBirdSVG(b);
+      elSkyLayer.appendChild(el);
+
+      const W = window.innerWidth;
+      const startX = leftToRight ? -64 : W + 64;
+      const endX = leftToRight ? W + 64 : -64;
+      const baseY = 58 + Math.random() * 68;
+      const amp = 14 + Math.random() * 14;
+      const dur = 4800 + Math.random() * 1600;
+      const t0 = performance.now();
+
+      // Wake up all kittens to watch
+      document.querySelectorAll('.cat-wrap').forEach((w) => w.classList.add('watching-bird'));
+
+      // Close-up bird chirps along flight path
+      Sound.playBirdChirp(leftToRight ? -0.75 : 0.75, true);
+      setTimeout(() => { if (birdActive) Sound.playBirdChirp(0, true); }, dur * 0.45);
+      setTimeout(() => { if (birdActive) Sound.playBirdChirp(leftToRight ? 0.75 : -0.75, true); }, dur * 0.8);
+
+      function frame(now) {
+        const t = Math.min(1, (now - t0) / dur);
+        const x = startX + (endX - startX) * t;
+        const y = baseY + Math.sin(t * Math.PI * 3.5) * amp;
+        const flip = leftToRight ? 1 : -1;
+        const tilt = Math.cos(t * Math.PI * 3.5) * 7;
+        el.style.transform = `translate3d(${x}px, ${y}px, 0) scaleX(${flip}) rotate(${tilt}deg)`;
+
+        // Update all kittens' gaze & head tilt in real time
+        const bx = x + 26;
+        const by = y + 18;
+        const cats = document.querySelectorAll('.cat-wrap');
+        for (let i = 0; i < cats.length; i++) {
+          const cw = cats[i];
+          const r = cw.getBoundingClientRect();
+          const cx = r.left + r.width * 0.5;
+          const cy = r.top + r.height * 0.42;
+          const ang = Math.atan2(by - cy, bx - cx);
+          const px = Math.cos(ang) * 2.2;
+          const py = Math.sin(ang) * 2.0;
+          const headTilt = Math.max(-9, Math.min(9, (bx - cx) / 28));
+
+          const pl = cw.querySelector('.cat-pupil-l');
+          const pr = cw.querySelector('.cat-pupil-r');
+          const hd = cw.querySelector('.cat-head');
+          if (pl) pl.style.transform = `translate(${px.toFixed(2)}px, ${py.toFixed(2)}px)`;
+          if (pr) pr.style.transform = `translate(${px.toFixed(2)}px, ${py.toFixed(2)}px)`;
+          if (hd) hd.style.transform = `rotate(${headTilt.toFixed(1)}deg)`;
+        }
+
+        if (t < 1) {
+          requestAnimationFrame(frame);
+        } else {
+          el.remove();
+          birdActive = false;
+          // Smoothly relax all kittens' gaze
+          document.querySelectorAll('.cat-wrap').forEach((cw) => {
+            cw.classList.remove('watching-bird');
+            const pl = cw.querySelector('.cat-pupil-l');
+            const pr = cw.querySelector('.cat-pupil-r');
+            const hd = cw.querySelector('.cat-head');
+            if (pl) pl.style.transform = '';
+            if (pr) pr.style.transform = '';
+            if (hd) hd.style.transform = '';
+          });
+          scheduleNextBird();
+        }
+      }
+      requestAnimationFrame(frame);
+    }
+
+    function scheduleNextBird(firstDelay) {
+      const delay = firstDelay || (9000 + Math.random() * 6000);
+      setTimeout(launchBird, delay);
+    }
+
+    /* ===== Floating Audio Mixer Positioning & Sliders ===== */
+    let audioPanelOpen = false;
+
+    function positionAudioPanel() {
+      if (!audioPanelOpen) return;
+      const btnRect = elMixerBtn.getBoundingClientRect();
+      const pw = Math.min(278, window.innerWidth - 20);
+      let left = btnRect.right - pw;
+      left = Math.max(10, Math.min(window.innerWidth - pw - 10, left));
+      const top = Math.min(window.innerHeight - 280, btnRect.bottom + 8);
+      elAudioPanel.style.left = left + 'px';
+      elAudioPanel.style.top = Math.max(10, top) + 'px';
+    }
+
+    function openAudioPanel() {
+      Sound.ensureContext();
+      audioPanelOpen = true;
+      elAudioBackdrop.classList.add('open');
+      elAudioPanel.classList.add('open');
+      elMixerBtn.classList.add('active');
+      Sound.syncUI();
+      positionAudioPanel();
+    }
+
+    function closeAudioPanel() {
+      audioPanelOpen = false;
+      elAudioBackdrop.classList.remove('open');
+      elAudioPanel.classList.remove('open');
+      elMixerBtn.classList.remove('active');
+    }
+
+    elMixerBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (audioPanelOpen) closeAudioPanel();
+      else openAudioPanel();
+    });
+
+    elAudioBackdrop.addEventListener('click', closeAudioPanel);
+    elAudioCloseBtn.addEventListener('click', closeAudioPanel);
+    elAudioPanel.addEventListener('pointerdown', (e) => e.stopPropagation());
+
+    window.addEventListener('resize', positionAudioPanel);
+    window.addEventListener('orientationchange', () => setTimeout(positionAudioPanel, 120));
+
+    // Wire sliders and channel toggles cleanly
+    elAudioPanel.querySelectorAll('.audio-slider').forEach((slider) => {
+      const ch = slider.dataset.channel;
+      slider.addEventListener('pointerdown', (e) => e.stopPropagation());
+      slider.addEventListener('input', (e) => {
+        e.stopPropagation();
+        Sound.setChannelVol(ch, slider.value);
+      });
+      slider.addEventListener('change', (e) => {
+        e.stopPropagation();
+        if (Number(slider.value) > 0) Sound.previewChannel(ch);
+      });
+    });
+
+    elAudioPanel.querySelectorAll('.audio-toggle').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        Sound.toggleChannel(btn.dataset.channel);
+      });
+    });
+
+    /* ===== Toolbar & Global Listeners ===== */
+    elMuteBtn.addEventListener('click', () => Sound.toggleMute());
+    elUndoBtn.addEventListener('click', undoMove);
+    elHintBtn.addEventListener('click', requestHint);
+    elAddShelfBtn.addEventListener('click', buyExtraShelf);
+    elRestartBtn.addEventListener('click', restartLevel);
+    elNextLevelBtn.addEventListener('click', () => {
+      Sound.ensureContext();
+      Sound.playSfx('tap');
+      startLevel(state.level + 1);
+    });
+
+    // Unlock audio cleanly on first touch/click anywhere
+    function unlockFirstGesture() {
+      Sound.ensureContext();
+    }
+    window.addEventListener('pointerdown', unlockFirstGesture, { once: true, passive: true });
+    window.addEventListener('touchstart', unlockFirstGesture, { once: true, passive: true });
+
+    // Mobile lifecycle: pause/resume Web Audio when tab hides
+    document.addEventListener('visibilitychange', () => {
+      if (!Sound.ctx) return;
+      try {
+        if (document.hidden) Sound.ctx.suspend();
+        else Sound.ctx.resume();
+      } catch (e) {}
+    });
+
+    /* ===== Boot ===== */
+    initPWA();
+    Sound.init();
+    startLevel(state.level);
+    scheduleIdleAnimation();
+    scheduleNextBird(4000);
+  })();
   </script>
 </body>
 </html>
